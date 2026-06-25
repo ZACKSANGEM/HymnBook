@@ -1,0 +1,3356 @@
+[
+  {
+    "id": "amazing-grace",
+    "number": 1,
+    "title": "Amazing Grace",
+    "author": "John Newton",
+    "year": 1779,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Amazing grace! How sweet the sound\nThat saved a wretch like me!\nI once was lost, but now am found;\nWas blind, but now I see."
+      },
+      {
+        "label": "Verse 2",
+        "text": "'Twas grace that taught my heart to fear,\nAnd grace my fears relieved;\nHow precious did that grace appear\nThe hour I first believed."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Through many dangers, toils and snares,\nI have already come;\n'Tis grace hath brought me safe thus far,\nAnd grace will lead me home."
+      },
+      {
+        "label": "Verse 4",
+        "text": "The Lord has promised good to me,\nHis Word my hope secures;\nHe will my Shield and Portion be,\nAs long as life endures."
+      },
+      {
+        "label": "Verse 5",
+        "text": "When we've been there ten thousand years,\nBright shining as the sun,\nWe've no less days to sing God's praise\nThan when we'd first begun."
+      }
+    ]
+  },
+  {
+    "id": "holy-holy-holy",
+    "number": 2,
+    "title": "Holy, Holy, Holy",
+    "author": "Reginald Heber",
+    "year": 1826,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Holy, holy, holy! Lord God Almighty!\nEarly in the morning our song shall rise to Thee;\nHoly, holy, holy, merciful and mighty!\nGod in three Persons, blessed Trinity!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Holy, holy, holy! All the saints adore Thee,\nCasting down their golden crowns around the glassy sea;\nCherubim and seraphim falling down before Thee,\nWhich wert, and art, and evermore shalt be."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Holy, holy, holy! Though the darkness hide Thee,\nThough the eye of sinful man Thy glory may not see;\nOnly Thou art holy; there is none beside Thee,\nPerfect in power, in love, and purity."
+      },
+      {
+        "label": "Verse 4",
+        "text": "Holy, holy, holy! Lord God Almighty!\nAll Thy works shall praise Thy Name, in earth, and sky, and sea;\nHoly, holy, holy; merciful and mighty!\nGod in three Persons, blessed Trinity!"
+      }
+    ]
+  },
+  {
+    "id": "it-is-well",
+    "number": 3,
+    "title": "It Is Well With My Soul",
+    "author": "Horatio Spafford",
+    "year": 1873,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "When peace, like a river, attendeth my way,\nWhen sorrows like sea billows roll;\nWhatever my lot, Thou hast taught me to say,\nIt is well, it is well with my soul."
+      },
+      {
+        "label": "Chorus",
+        "text": "It is well with my soul,\nIt is well, it is well with my soul."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Though Satan should buffet, though trials should come,\nLet this blest assurance control,\nThat Christ hath regarded my helpless estate,\nAnd hath shed His own blood for my soul."
+      },
+      {
+        "label": "Verse 3",
+        "text": "My sin, oh the bliss of this glorious thought!\nMy sin, not in part but the whole,\nIs nailed to the cross, and I bear it no more,\nPraise the Lord, praise the Lord, O my soul!"
+      },
+      {
+        "label": "Verse 4",
+        "text": "And Lord, haste the day when my faith shall be sight,\nThe clouds be rolled back as a scroll;\nThe trump shall resound, and the Lord shall descend,\nEven so, it is well with my soul."
+      }
+    ]
+  },
+  {
+    "id": "blessed-assurance",
+    "number": 4,
+    "title": "Blessed Assurance",
+    "author": "Fanny Crosby",
+    "year": 1873,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Blessed assurance, Jesus is mine!\nO what a foretaste of glory divine!\nHeir of salvation, purchase of God,\nBorn of His Spirit, washed in His blood."
+      },
+      {
+        "label": "Chorus",
+        "text": "This is my story, this is my song,\nPraising my Savior all the day long;\nThis is my story, this is my song,\nPraising my Savior all the day long."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Perfect submission, perfect delight,\nVisions of rapture now burst on my sight;\nAngels descending bring from above\nEchoes of mercy, whispers of love."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Perfect submission, all is at rest;\nI in my Savior am happy and blest,\nWatching and waiting, looking above,\nFilled with His goodness, lost in His love."
+      }
+    ]
+  },
+  {
+    "id": "rock-of-ages",
+    "number": 5,
+    "title": "Rock of Ages",
+    "author": "Augustus Toplady",
+    "year": 1776,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Rock of Ages, cleft for me,\nLet me hide myself in Thee;\nLet the water and the blood,\nFrom Thy wounded side which flowed,\nBe of sin the double cure;\nSave from wrath and make me pure."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Not the labors of my hands\nCan fulfill Thy law's demands;\nCould my zeal no respite know,\nCould my tears forever flow,\nAll for sin could not atone;\nThou must save, and Thou alone."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Nothing in my hand I bring,\nSimply to the cross I cling;\nNaked, come to Thee for dress;\nHelpless, look to Thee for grace;\nFoul, I to the fountain fly;\nWash me, Savior, or I die."
+      },
+      {
+        "label": "Verse 4",
+        "text": "While I draw this fleeting breath,\nWhen mine eyes shall close in death,\nWhen I soar to worlds unknown,\nSee Thee on Thy judgment throne,\nRock of Ages, cleft for me,\nLet me hide myself in Thee."
+      }
+    ]
+  },
+  {
+    "id": "what-a-friend",
+    "number": 6,
+    "title": "What a Friend We Have in Jesus",
+    "author": "Joseph Scriven",
+    "year": 1855,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "What a friend we have in Jesus,\nAll our sins and griefs to bear!\nWhat a privilege to carry\nEverything to God in prayer!\nO what peace we often forfeit,\nO what needless pain we bear,\nAll because we do not carry\nEverything to God in prayer."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Have we trials and temptations?\nIs there trouble anywhere?\nWe should never be discouraged;\nTake it to the Lord in prayer.\nCan we find a friend so faithful\nWho will all our sorrows share?\nJesus knows our every weakness;\nTake it to the Lord in prayer."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Are we weak and heavy laden,\nCumbered with a load of care?\nPrecious Savior, still our refuge,\nTake it to the Lord in prayer.\nDo thy friends despise, forsake thee?\nTake it to the Lord in prayer!\nIn His arms He'll take and shield thee,\nThou wilt find a solace there."
+      }
+    ]
+  },
+  {
+    "id": "come-thou-fount",
+    "number": 7,
+    "title": "Come, Thou Fount of Every Blessing",
+    "author": "Robert Robinson",
+    "year": 1758,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Come, Thou Fount of every blessing,\nTune my heart to sing Thy grace;\nStreams of mercy, never ceasing,\nCall for songs of loudest praise.\nTeach me some melodious sonnet,\nSung by flaming tongues above.\nPraise the mount, I'm fixed upon it,\nMount of Thy redeeming love."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Here I raise my Ebenezer;\nHither by Thy help I've come;\nAnd I hope, by Thy good pleasure,\nSafely to arrive at home.\nJesus sought me when a stranger,\nWandering from the fold of God;\nHe, to rescue me from danger,\nInterposed His precious blood."
+      },
+      {
+        "label": "Verse 3",
+        "text": "O to grace how great a debtor\nDaily I'm constrained to be!\nLet Thy goodness, like a fetter,\nBind my wandering heart to Thee.\nProne to wander, Lord, I feel it,\nProne to leave the God I love;\nHere's my heart, O take and seal it,\nSeal it for Thy courts above."
+      }
+    ]
+  },
+  {
+    "id": "abide-with-me",
+    "number": 8,
+    "title": "Abide With Me",
+    "author": "Henry Lyte",
+    "year": 1847,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Abide with me; fast falls the eventide;\nThe darkness deepens; Lord, with me abide.\nWhen other helpers fail and comforts flee,\nHelp of the helpless, O abide with me."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Swift to its close ebbs out life's little day;\nEarth's joys grow dim; its glories pass away;\nChange and decay in all around I see;\nO Thou who changest not, abide with me."
+      },
+      {
+        "label": "Verse 3",
+        "text": "I need Thy presence every passing hour.\nWhat but Thy grace can foil the tempter's power?\nWho, like Thyself, my guide and stay can be?\nThrough cloud and sunshine, Lord, abide with me."
+      },
+      {
+        "label": "Verse 4",
+        "text": "Hold Thou Thy cross before my closing eyes;\nShine through the gloom and point me to the skies.\nHeaven's morning breaks, and earth's vain shadows flee;\nIn life, in death, O Lord, abide with me."
+      }
+    ]
+  },
+  {
+    "id": "to-god-be-the-glory",
+    "number": 9,
+    "title": "To God Be the Glory",
+    "author": "Fanny Crosby",
+    "year": 1875,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "To God be the glory, great things He hath done;\nSo loved He the world that He gave us His Son,\nWho yielded His life an atonement for sin,\nAnd opened the life gate that all may go in."
+      },
+      {
+        "label": "Chorus",
+        "text": "Praise the Lord, praise the Lord,\nLet the earth hear His voice!\nPraise the Lord, praise the Lord,\nLet the people rejoice!\nO come to the Father, through Jesus the Son,\nAnd give Him the glory, great things He hath done."
+      },
+      {
+        "label": "Verse 2",
+        "text": "O perfect redemption, the purchase of blood,\nTo every believer the promise of God;\nThe vilest offender who truly believes,\nThat moment from Jesus a pardon receives."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Great things He hath taught us, great things He hath done,\nAnd great our rejoicing through Jesus the Son;\nBut purer, and higher, and greater will be\nOur wonder, our transport, when Jesus we see."
+      }
+    ]
+  },
+  {
+    "id": "be-thou-my-vision",
+    "number": 10,
+    "title": "Be Thou My Vision",
+    "author": "Irish hymn, tr. Mary Byrne",
+    "year": 750,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Be Thou my Vision, O Lord of my heart;\nNaught be all else to me, save that Thou art.\nThou my best Thought, by day or by night,\nWaking or sleeping, Thy presence my light."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Be Thou my Wisdom, and Thou my true Word;\nI ever with Thee and Thou with me, Lord;\nThou my great Father, I Thy true son;\nThou in me dwelling, and I with Thee one."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Riches I heed not, nor man's empty praise,\nThou mine Inheritance, now and always:\nThou and Thou only, first in my heart,\nHigh King of Heaven, my Treasure Thou art."
+      },
+      {
+        "label": "Verse 4",
+        "text": "High King of Heaven, my victory won,\nMay I reach Heaven's joys, O bright Heaven's Sun!\nHeart of my own heart, whatever befall,\nStill be my Vision, O Ruler of all."
+      }
+    ]
+  },
+  {
+    "id": "crown-him",
+    "number": 11,
+    "title": "Crown Him With Many Crowns",
+    "author": "Matthew Bridges",
+    "year": 1851,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Crown Him with many crowns,\nThe Lamb upon His throne.\nHark! How the heavenly anthem drowns\nAll music but its own.\nAwake, my soul, and sing\nOf Him who died for thee,\nAnd hail Him as thy matchless King\nThrough all eternity."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Crown Him the Lord of life,\nWho triumphed o'er the grave,\nAnd rose victorious in the strife\nFor those He came to save.\nHis glories now we sing,\nWho died, and rose on high,\nWho died eternal life to bring,\nAnd lives that death may die."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Crown Him the Lord of love;\nBehold His hands and side,\nRich wounds, yet visible above,\nIn beauty glorified.\nNo angel in the sky\nCan fully bear that sight,\nBut downward bends His burning eye\nAt mysteries so bright."
+      },
+      {
+        "label": "Verse 4",
+        "text": "Crown Him the Lord of peace,\nWhose power a scepter sways\nFrom pole to pole, that wars may cease,\nAnd all be prayer and praise.\nHis reign shall know no end,\nAnd round His pierced feet\nFair flowers of paradise extend\nTheir fragrance ever sweet."
+      }
+    ]
+  },
+  {
+    "id": "and-can-it-be",
+    "number": 12,
+    "title": "And Can It Be That I Should Gain",
+    "author": "Charles Wesley",
+    "year": 1738,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "And can it be that I should gain\nAn interest in the Savior's blood?\nDied He for me, who caused His pain—\nFor me, who Him to death pursued?\nAmazing love! How can it be,\nThat Thou, my God, shouldst die for me?"
+      },
+      {
+        "label": "Chorus",
+        "text": "Amazing love! How can it be,\nThat Thou, my God, shouldst die for me?"
+      },
+      {
+        "label": "Verse 2",
+        "text": "He left His Father's throne above\nSo free, so infinite His grace—\nEmptied Himself of all but love,\nAnd bled for Adam's helpless race:\n'Tis mercy all, immense and free,\nFor O my God, it found out me!"
+      },
+      {
+        "label": "Verse 3",
+        "text": "No condemnation now I dread;\nJesus, and all in Him, is mine;\nAlive in Him, my living Head,\nAnd clothed in righteousness divine,\nBold I approach th'eternal throne,\nAnd claim the crown, through Christ my own."
+      }
+    ]
+  },
+  {
+    "id": "o-for-a-thousand-tongues",
+    "number": 13,
+    "title": "O For a Thousand Tongues to Sing",
+    "author": "Charles Wesley",
+    "year": 1739,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "O for a thousand tongues to sing\nMy great Redeemer's praise,\nThe glories of my God and King,\nThe triumphs of His grace!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "My gracious Master and my God,\nAssist me to proclaim,\nTo spread through all the earth abroad\nThe honors of Thy name."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Jesus! the name that charms our fears,\nThat bids our sorrows cease;\n'Tis music in the sinner's ears,\n'Tis life, and health, and peace."
+      },
+      {
+        "label": "Verse 4",
+        "text": "He breaks the power of canceled sin,\nHe sets the prisoner free;\nHis blood can make the foulest clean,\nHis blood availed for me."
+      }
+    ]
+  },
+  {
+    "id": "how-great-thou-art",
+    "number": 14,
+    "title": "How Great Thou Art",
+    "author": "Carl Boberg",
+    "year": 1885,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "O Lord my God, when I in awesome wonder\nConsider all the worlds Thy hands have made,\nI see the stars, I hear the rolling thunder,\nThy power throughout the universe displayed."
+      },
+      {
+        "label": "Chorus",
+        "text": "Then sings my soul, my Savior God, to Thee:\nHow great Thou art! How great Thou art!\nThen sings my soul, my Savior God, to Thee:\nHow great Thou art! How great Thou art!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "When through the woods and forest glades I wander\nAnd hear the birds sing sweetly in the trees,\nWhen I look down from lofty mountain grandeur\nAnd hear the brook and feel the gentle breeze."
+      },
+      {
+        "label": "Verse 3",
+        "text": "And when I think that God, His Son not sparing,\nSent Him to die, I scarce can take it in,\nThat on the cross, my burden gladly bearing,\nHe bled and died to take away my sin."
+      },
+      {
+        "label": "Verse 4",
+        "text": "When Christ shall come with shout of acclamation\nAnd take me home, what joy shall fill my heart!\nThen I shall bow in humble adoration\nAnd there proclaim, my God, how great Thou art!"
+      }
+    ]
+  },
+  {
+    "id": "great-is-thy-faithfulness",
+    "number": 15,
+    "title": "Great Is Thy Faithfulness",
+    "author": "Thomas Chisholm",
+    "year": 1923,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Great is Thy faithfulness, O God my Father;\nThere is no shadow of turning with Thee;\nThou changest not, Thy compassions, they fail not;\nAs Thou hast been, Thou forever will be."
+      },
+      {
+        "label": "Chorus",
+        "text": "Great is Thy faithfulness!\nGreat is Thy faithfulness!\nMorning by morning new mercies I see.\nAll I have needed Thy hand hath provided;\nGreat is Thy faithfulness, Lord, unto me!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Summer and winter and springtime and harvest,\nSun, moon and stars in their courses above\nJoin with all nature in manifold witness\nTo Thy great faithfulness, mercy and love."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Pardon for sin and a peace that endureth\nThine own dear presence to cheer and to guide;\nStrength for today and bright hope for tomorrow,\nBlessings all mine, with ten thousand beside!"
+      }
+    ]
+  },
+  {
+    "id": "a-mighty-fortress",
+    "number": 16,
+    "title": "A Mighty Fortress Is Our God",
+    "author": "Martin Luther",
+    "year": 1529,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "A mighty fortress is our God,\nA bulwark never failing;\nOur helper He amid the flood\nOf mortal ills prevailing.\nFor still our ancient foe\nDoth seek to work us woe;\nHis craft and power are great,\nAnd armed with cruel hate,\nOn earth is not his equal."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Did we in our own strength confide,\nOur striving would be losing;\nWere not the right Man on our side,\nThe Man of God's own choosing.\nDost ask who that may be?\nChrist Jesus, it is He;\nLord Sabaoth, His name,\nFrom age to age the same,\nAnd He must win the battle."
+      },
+      {
+        "label": "Verse 3",
+        "text": "And though this world, with devils filled,\nShould threaten to undo us,\nWe will not fear, for God hath willed\nHis truth to triumph through us.\nThe Prince of Darkness grim,\nWe tremble not for him;\nHis rage we can endure,\nFor lo, his doom is sure;\nOne little word shall fell him."
+      },
+      {
+        "label": "Verse 4",
+        "text": "That word above all earthly powers,\nNo thanks to them, abideth;\nThe Spirit and the gifts are ours,\nThrough Him who with us sideth.\nLet goods and kindred go,\nThis mortal life also;\nThe body they may kill:\nGod's truth abideth still;\nHis kingdom is forever."
+      }
+    ]
+  },
+  {
+    "id": "nearer-my-god",
+    "number": 17,
+    "title": "Nearer, My God, to Thee",
+    "author": "Sarah Adams",
+    "year": 1841,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Nearer, my God, to Thee, nearer to Thee!\nE'en though it be a cross that raiseth me,\nStill all my song shall be, nearer, my God, to Thee.\nNearer, my God, to Thee, nearer to Thee!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Though like the wanderer, the sun gone down,\nDarkness be over me, my rest a stone;\nYet in my dreams I'd be nearer, my God, to Thee.\nNearer, my God, to Thee, nearer to Thee!"
+      },
+      {
+        "label": "Verse 3",
+        "text": "There let the way appear, steps unto Heav'n;\nAll that Thou sendest me, in mercy giv'n;\nAngels to beckon me nearer, my God, to Thee.\nNearer, my God, to Thee, nearer to Thee!"
+      }
+    ]
+  },
+  {
+    "id": "just-as-i-am",
+    "number": 18,
+    "title": "Just As I Am",
+    "author": "Charlotte Elliott",
+    "year": 1835,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Just as I am, without one plea,\nBut that Thy blood was shed for me,\nAnd that Thou bidst me come to Thee,\nO Lamb of God, I come, I come."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Just as I am, and waiting not\nTo rid my soul of one dark blot,\nTo Thee whose blood can cleanse each spot,\nO Lamb of God, I come, I come."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Just as I am, though tossed about\nWith many a conflict, many a doubt,\nFightings and fears within, without,\nO Lamb of God, I come, I come."
+      },
+      {
+        "label": "Verse 4",
+        "text": "Just as I am, Thou wilt receive,\nWilt welcome, pardon, cleanse, relieve;\nBecause Thy promise I believe,\nO Lamb of God, I come, I come."
+      }
+    ]
+  },
+  {
+    "id": "the-old-rugged-cross",
+    "number": 19,
+    "title": "The Old Rugged Cross",
+    "author": "George Bennard",
+    "year": 1913,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "On a hill far away stood an old rugged cross,\nThe emblem of suffering and shame;\nAnd I love that old cross where the dearest and best\nFor a world of lost sinners was slain."
+      },
+      {
+        "label": "Chorus",
+        "text": "So I'll cherish the old rugged cross,\nTill my trophies at last I lay down;\nI will cling to the old rugged cross,\nAnd exchange it some day for a crown."
+      },
+      {
+        "label": "Verse 2",
+        "text": "O that old rugged cross, so despised by the world,\nHas a wondrous attraction for me;\nFor the dear Lamb of God left His glory above\nTo bear it to dark Calvary."
+      },
+      {
+        "label": "Verse 3",
+        "text": "In that old rugged cross, stained with blood so divine,\nA wondrous beauty I see,\nFor 'twas on that old cross Jesus suffered and died,\nTo pardon and sanctify me."
+      }
+    ]
+  },
+  {
+    "id": "all-hail-the-power",
+    "number": 20,
+    "title": "All Hail the Power of Jesus' Name",
+    "author": "Edward Perronet",
+    "year": 1779,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "All hail the power of Jesus' name!\nLet angels prostrate fall;\nBring forth the royal diadem,\nAnd crown Him Lord of all.\nBring forth the royal diadem,\nAnd crown Him Lord of all!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Ye chosen seed of Israel's race,\nYe ransomed from the fall,\nHail Him who saves you by His grace,\nAnd crown Him Lord of all.\nHail Him who saves you by His grace,\nAnd crown Him Lord of all!"
+      },
+      {
+        "label": "Verse 3",
+        "text": "Let every kindred, every tribe\nOn this terrestrial ball,\nTo Him all majesty ascribe,\nAnd crown Him Lord of all.\nTo Him all majesty ascribe,\nAnd crown Him Lord of all!"
+      },
+      {
+        "label": "Verse 4",
+        "text": "O that with yonder sacred throng\nWe at His feet may fall!\nWe'll join the everlasting song,\nAnd crown Him Lord of all.\nWe'll join the everlasting song,\nAnd crown Him Lord of all!"
+      }
+    ]
+  },
+  {
+    "id": "faith-of-our-fathers",
+    "number": 21,
+    "title": "Faith of Our Fathers",
+    "author": "Frederick Faber",
+    "year": 1849,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Faith of our fathers, living still,\nIn spite of dungeon, fire and sword;\nO how our hearts beat high with joy\nWhenever we hear that glorious word!"
+      },
+      {
+        "label": "Chorus",
+        "text": "Faith of our fathers, holy faith!\nWe will be true to thee till death."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Our fathers, chained in prisons dark,\nWere still in heart and conscience free;\nHow sweet would be their children's fate,\nIf they, like them, could die for thee!"
+      },
+      {
+        "label": "Verse 3",
+        "text": "Faith of our fathers, we will love\nBoth friend and foe in all our strife;\nAnd preach thee, too, as love knows how\nBy kindly words and virtuous life."
+      }
+    ]
+  },
+  {
+    "id": "joyful-joyful",
+    "number": 22,
+    "title": "Joyful, Joyful, We Adore Thee",
+    "author": "Henry van Dyke",
+    "year": 1907,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Joyful, joyful, we adore Thee,\nGod of glory, Lord of love;\nHearts unfold like flowers before Thee,\nOpening to the sun above."
+      },
+      {
+        "label": "Verse 2",
+        "text": "All Thy works with joy surround Thee,\nEarth and heaven reflect Thy rays,\nStars and angels sing around Thee,\nCenter of unbroken praise."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Thou art giving and forgiving,\nEver blessing, ever blest,\nWellspring of the joy of living,\nOcean depth of happy rest!"
+      },
+      {
+        "label": "Verse 4",
+        "text": "Mortals, join the happy chorus,\nWhich the morning stars began;\nFather love is reigning o'er us,\nBrother love binds man to man."
+      }
+    ]
+  },
+  {
+    "id": "lead-kindly-light",
+    "number": 23,
+    "title": "Lead, Kindly Light",
+    "author": "John Henry Newman",
+    "year": 1833,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Lead, kindly Light, amid the encircling gloom,\nLead Thou me on!\nThe night is dark, and I am far from home—\nLead Thou me on!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "I was not ever thus, nor prayed that Thou\nShouldst lead me on.\nI loved to choose and see my path; but now\nLead Thou me on!"
+      },
+      {
+        "label": "Verse 3",
+        "text": "So long Thy power hath blest me, sure it still\nWill lead me on,\nO'er moor and fen, o'er crag and torrent, till\nThe night is gone."
+      }
+    ]
+  },
+  {
+    "id": "standing-on-the-promises",
+    "number": 24,
+    "title": "Standing on the Promises",
+    "author": "Russell Carter",
+    "year": 1886,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Standing on the promises of Christ my King,\nThrough eternal ages let His praises ring;\nGlory in the highest, I will shout and sing,\nStanding on the promises of God."
+      },
+      {
+        "label": "Chorus",
+        "text": "Standing, standing,\nStanding on the promises of God my Savior;\nStanding, standing,\nI'm standing on the promises of God."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Standing on the promises that cannot fail,\nWhen the howling storms of doubt and fear assail,\nBy the living Word of God I shall prevail,\nStanding on the promises of God."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Standing on the promises of Christ the Lord,\nBound to Him eternally by love's strong cord,\nOvercoming daily with the Spirit's sword,\nStanding on the promises of God."
+      }
+    ]
+  },
+  {
+    "id": "pass-me-not",
+    "number": 25,
+    "title": "Pass Me Not, O Gentle Savior",
+    "author": "Fanny Crosby",
+    "year": 1868,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Pass me not, O gentle Savior,\nHear my humble cry;\nWhile on others Thou art calling,\nDo not pass me by."
+      },
+      {
+        "label": "Chorus",
+        "text": "Savior, Savior, hear my humble cry;\nWhile on others Thou art calling,\nDo not pass me by."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Let me at Thy throne of mercy\nFind a sweet relief,\nKneeling there in deep contrition;\nHelp my unbelief."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Trusting only in Thy merit,\nWould I seek Thy face;\nHeal my wounded, broken spirit,\nSave me by Thy grace."
+      }
+    ]
+  },
+  {
+    "id": "love-divine",
+    "number": 26,
+    "title": "Love Divine, All Loves Excelling",
+    "author": "Charles Wesley",
+    "year": 1747,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Love divine, all loves excelling,\nJoy of heaven, to earth come down;\nFix in us Thy humble dwelling;\nAll Thy faithful mercies crown!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Breathe, O breathe Thy loving Spirit\nInto every troubled breast!\nLet us all in Thee inherit;\nLet us find that second rest."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Come, Almighty to deliver,\nLet us all Thy life receive;\nSuddenly return and never,\nNevermore Thy temples leave."
+      },
+      {
+        "label": "Verse 4",
+        "text": "Finish, then, Thy new creation;\nPure and spotless let us be.\nLet us see Thy great salvation\nPerfectly restored in Thee."
+      }
+    ]
+  },
+  {
+    "id": "onward-christian-soldiers",
+    "number": 27,
+    "title": "Onward, Christian Soldiers",
+    "author": "Sabine Baring-Gould",
+    "year": 1865,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Onward, Christian soldiers, marching as to war,\nWith the cross of Jesus going on before.\nChrist, the royal Master, leads against the foe;\nForward into battle see His banners go!"
+      },
+      {
+        "label": "Chorus",
+        "text": "Onward, Christian soldiers, marching as to war,\nWith the cross of Jesus going on before."
+      },
+      {
+        "label": "Verse 2",
+        "text": "At the sign of triumph Satan's host doth flee;\nOn then, Christian soldiers, on to victory!\nHell's foundations quiver at the shout of praise;\nBrothers, lift your voices, loud your anthems raise."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Like a mighty army moves the church of God;\nBrothers, we are treading where the saints have trod.\nWe are not divided, all one body we,\nOne in hope and doctrine, one in charity."
+      }
+    ]
+  },
+  {
+    "id": "my-faith-looks-up",
+    "number": 28,
+    "title": "My Faith Looks Up to Thee",
+    "author": "Ray Palmer",
+    "year": 1830,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "My faith looks up to Thee,\nThou Lamb of Calvary, Savior divine!\nNow hear me while I pray,\nTake all my guilt away,\nO let me from this day be wholly Thine!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "May Thy rich grace impart\nStrength to my fainting heart, my zeal inspire!\nAs Thou hast died for me,\nO may my love to Thee\nPure, warm, and changeless be, a living fire!"
+      },
+      {
+        "label": "Verse 3",
+        "text": "While life's dark maze I tread,\nAnd griefs around me spread, be Thou my Guide;\nBid darkness turn to day,\nWipe sorrow's tears away,\nNor let me ever stray from Thee aside."
+      }
+    ]
+  },
+  {
+    "id": "leaning-on-the-everlasting-arms",
+    "number": 29,
+    "title": "Leaning on the Everlasting Arms",
+    "author": "Elisha Hoffman",
+    "year": 1887,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "What a fellowship, what a joy divine,\nLeaning on the everlasting arms;\nWhat a blessedness, what a peace is mine,\nLeaning on the everlasting arms."
+      },
+      {
+        "label": "Chorus",
+        "text": "Leaning, leaning, safe and secure from all alarms;\nLeaning, leaning, leaning on the everlasting arms."
+      },
+      {
+        "label": "Verse 2",
+        "text": "O how sweet to walk in this pilgrim way,\nLeaning on the everlasting arms;\nO how bright the path grows from day to day,\nLeaning on the everlasting arms."
+      },
+      {
+        "label": "Verse 3",
+        "text": "What have I to dread, what have I to fear,\nLeaning on the everlasting arms?\nI have blessed peace with my Lord so near,\nLeaning on the everlasting arms."
+      }
+    ]
+  },
+  {
+    "id": "i-need-thee",
+    "number": 30,
+    "title": "I Need Thee Every Hour",
+    "author": "Annie Hawks",
+    "year": 1872,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "I need Thee every hour, most gracious Lord;\nNo tender voice like Thine can peace afford."
+      },
+      {
+        "label": "Chorus",
+        "text": "I need Thee, O I need Thee;\nEvery hour I need Thee;\nO bless me now, my Savior,\nI come to Thee."
+      },
+      {
+        "label": "Verse 2",
+        "text": "I need Thee every hour; stay Thou nearby;\nTemptations lose their power when Thou art nigh."
+      },
+      {
+        "label": "Verse 3",
+        "text": "I need Thee every hour, in joy or pain;\nCome quickly and abide, or life is vain."
+      },
+      {
+        "label": "Verse 4",
+        "text": "I need Thee every hour; teach me Thy will;\nAnd Thy rich promises in me fulfill."
+      }
+    ]
+  },
+  {
+    "id": "oh-worship-the-king",
+    "number": 31,
+    "title": "O Worship the King",
+    "author": "Robert Grant",
+    "year": 1833,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "O worship the King, all glorious above,\nO gratefully sing His power and His love;\nOur Shield and Defender, the Ancient of Days,\nPavilioned in splendor, and girded with praise."
+      },
+      {
+        "label": "Verse 2",
+        "text": "O tell of His might, O sing of His grace,\nWhose robe is the light, whose canopy space,\nHis chariots of wrath the deep thunderclouds form,\nAnd dark is His path on the wings of the storm."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Thy bountiful care, what tongue can recite?\nIt breathes in the air, it shines in the light;\nIt streams from the hills, it descends to the plain,\nAnd sweetly distills in the dew and the rain."
+      },
+      {
+        "label": "Verse 4",
+        "text": "Frail children of dust, and feeble as frail,\nIn Thee do we trust, nor find Thee to fail;\nThy mercies how tender, how firm to the end,\nOur Maker, Defender, Redeemer, and Friend."
+      }
+    ]
+  },
+  {
+    "id": "when-i-survey",
+    "number": 32,
+    "title": "When I Survey the Wondrous Cross",
+    "author": "Isaac Watts",
+    "year": 1707,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "When I survey the wondrous cross\nOn which the Prince of glory died,\nMy richest gain I count but loss,\nAnd pour contempt on all my pride."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Forbid it, Lord, that I should boast,\nSave in the death of Christ my God!\nAll the vain things that charm me most,\nI sacrifice them to His blood."
+      },
+      {
+        "label": "Verse 3",
+        "text": "See from His head, His hands, His feet,\nSorrow and love flow mingled down!\nDid e'er such love and sorrow meet,\nOr thorns compose so rich a crown?"
+      },
+      {
+        "label": "Verse 4",
+        "text": "Were the whole realm of nature mine,\nThat were a present far too small;\nLove so amazing, so divine,\nDemands my soul, my life, my all."
+      }
+    ]
+  },
+  {
+    "id": "this-is-my-fathers-world",
+    "number": 33,
+    "title": "This Is My Father's World",
+    "author": "Maltbie Babcock",
+    "year": 1901,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "This is my Father's world,\nAnd to my listening ears\nAll nature sings, and round me rings\nThe music of the spheres."
+      },
+      {
+        "label": "Verse 2",
+        "text": "This is my Father's world:\nThe birds their carols raise,\nThe morning light, the lily white,\nDeclare their Maker's praise."
+      },
+      {
+        "label": "Verse 3",
+        "text": "This is my Father's world.\nO let me ne'er forget\nThat though the wrong seems oft so strong,\nGod is the ruler yet."
+      }
+    ]
+  },
+  {
+    "id": "how-firm-a-foundation",
+    "number": 34,
+    "title": "How Firm a Foundation",
+    "author": "John Rippon",
+    "year": 1787,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "How firm a foundation, ye saints of the Lord,\nIs laid for your faith in His excellent Word!\nWhat more can He say than to you He hath said,\nTo you who for refuge to Jesus have fled?"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Fear not, I am with thee, O be not dismayed,\nFor I am thy God and will still give thee aid;\nI'll strengthen and help thee, and cause thee to stand\nUpheld by My righteous, omnipotent hand."
+      },
+      {
+        "label": "Verse 3",
+        "text": "When through the deep waters I call thee to go,\nThe rivers of woe shall not thee overflow;\nFor I will be with thee, thy troubles to bless,\nAnd sanctify to thee thy deepest distress."
+      },
+      {
+        "label": "Verse 4",
+        "text": "The soul that on Jesus hath leaned for repose,\nI will not, I will not desert to its foes;\nThat soul, though all hell should endeavor to shake,\nI'll never, no never, no never forsake!"
+      }
+    ]
+  },
+  {
+    "id": "christ-the-lord-is-risen",
+    "number": 35,
+    "title": "Christ the Lord Is Risen Today",
+    "author": "Charles Wesley",
+    "year": 1739,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Christ the Lord is risen today, Alleluia!\nSons of men and angels say, Alleluia!\nRaise your joys and triumphs high, Alleluia!\nSing, ye heavens, and earth reply, Alleluia!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Lives again our glorious King, Alleluia!\nWhere, O death, is now thy sting? Alleluia!\nOnce He died our souls to save, Alleluia!\nWhere's thy victory, boasting grave? Alleluia!"
+      },
+      {
+        "label": "Verse 3",
+        "text": "Love's redeeming work is done, Alleluia!\nFought the fight, the battle won, Alleluia!\nDeath in vain forbids Him rise, Alleluia!\nChrist has opened paradise, Alleluia!"
+      },
+      {
+        "label": "Verse 4",
+        "text": "Soar we now where Christ has led, Alleluia!\nFollowing our exalted Head, Alleluia!\nMade like Him, like Him we rise, Alleluia!\nOurs the cross, the grave, the skies, Alleluia!"
+      }
+    ]
+  },
+  {
+    "id": "fairest-lord-jesus",
+    "number": 36,
+    "title": "Fairest Lord Jesus",
+    "author": "Münster Gesangbuch",
+    "year": 1677,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Fairest Lord Jesus, Ruler of all nature,\nO Thou of God and man the Son,\nThee will I cherish, Thee will I honor,\nThou, my soul's glory, joy, and crown."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Fair are the meadows, fairer still the woodlands,\nRobed in the blooming garb of spring;\nJesus is fairer, Jesus is purer,\nWho makes the woeful heart to sing."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Fair is the sunshine, fairer still the moonlight,\nAnd all the twinkling starry host;\nJesus shines brighter, Jesus shines purer\nThan all the angels heaven can boast."
+      }
+    ]
+  },
+  {
+    "id": "take-my-life",
+    "number": 37,
+    "title": "Take My Life and Let It Be",
+    "author": "Frances Havergal",
+    "year": 1874,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Take my life and let it be\nConsecrated, Lord, to Thee.\nTake my moments and my days,\nLet them flow in ceaseless praise."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Take my hands and let them move\nAt the impulse of Thy love.\nTake my feet and let them be\nSwift and beautiful for Thee."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Take my voice and let me sing,\nAlways, only for my King.\nTake my lips and let them be\nFilled with messages from Thee."
+      },
+      {
+        "label": "Verse 4",
+        "text": "Take my will and make it Thine,\nIt shall be no longer mine.\nTake my heart, it is Thine own;\nIt shall be Thy royal throne."
+      }
+    ]
+  },
+  {
+    "id": "sweet-hour-of-prayer",
+    "number": 38,
+    "title": "Sweet Hour of Prayer",
+    "author": "William Walford",
+    "year": 1845,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Sweet hour of prayer! Sweet hour of prayer!\nThat calls me from a world of care,\nAnd bids me at my Father's throne\nMake all my wants and wishes known."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Sweet hour of prayer! Sweet hour of prayer!\nThe joys I feel, the bliss I share,\nOf those whose anxious spirits burn\nWith strong desires for thy return!"
+      },
+      {
+        "label": "Verse 3",
+        "text": "Sweet hour of prayer! Sweet hour of prayer!\nThy wings shall my petition bear\nTo Him whose truth and faithfulness\nEngage the waiting soul to bless."
+      }
+    ]
+  },
+  {
+    "id": "i-surrender-all",
+    "number": 39,
+    "title": "I Surrender All",
+    "author": "Judson Van DeVenter",
+    "year": 1896,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "All to Jesus I surrender;\nAll to Him I freely give;\nI will ever love and trust Him,\nIn His presence daily live."
+      },
+      {
+        "label": "Chorus",
+        "text": "I surrender all, I surrender all,\nAll to Thee, my blessed Savior,\nI surrender all."
+      },
+      {
+        "label": "Verse 2",
+        "text": "All to Jesus I surrender;\nHumbly at His feet I bow,\nWorldly pleasures all forsaken;\nTake me, Jesus, take me now."
+      },
+      {
+        "label": "Verse 3",
+        "text": "All to Jesus I surrender;\nMake me, Savior, wholly Thine;\nLet me feel the Holy Spirit,\nTruly know that Thou art mine."
+      }
+    ]
+  },
+  {
+    "id": "near-the-cross",
+    "number": 40,
+    "title": "Near the Cross",
+    "author": "Fanny Crosby",
+    "year": 1869,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Jesus, keep me near the cross;\nThere a precious fountain,\nFree to all, a healing stream,\nFlows from Calvary's mountain."
+      },
+      {
+        "label": "Chorus",
+        "text": "In the cross, in the cross,\nBe my glory ever,\nTill my raptured soul shall find\nRest beyond the river."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Near the cross, a trembling soul,\nLove and mercy found me;\nThere the bright and morning star\nSheds its beams around me."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Near the cross! O Lamb of God,\nBring its scenes before me;\nHelp me walk from day to day\nWith its shadow o'er me."
+      }
+    ]
+  },
+  {
+    "id": "praise-god-doxology",
+    "number": 41,
+    "title": "Praise God, from Whom All Blessings Flow",
+    "author": "Thomas Ken",
+    "year": 1674,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Praise God, from whom all blessings flow;\nPraise Him, all creatures here below;\nPraise Him above, ye heavenly host;\nPraise Father, Son, and Holy Ghost. Amen."
+      }
+    ]
+  },
+  {
+    "id": "jesus-loves-me",
+    "number": 42,
+    "title": "Jesus Loves Me",
+    "author": "Anna Warner",
+    "year": 1860,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Jesus loves me! This I know,\nFor the Bible tells me so.\nLittle ones to Him belong;\nThey are weak, but He is strong."
+      },
+      {
+        "label": "Chorus",
+        "text": "Yes, Jesus loves me!\nYes, Jesus loves me!\nYes, Jesus loves me!\nThe Bible tells me so."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Jesus loves me! He who died\nHeaven's gate to open wide;\nHe will wash away my sin,\nLet His little child come in."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Jesus loves me! He will stay\nClose beside me all the way;\nThou hast bled and died for me,\nI will henceforth live for Thee."
+      }
+    ]
+  },
+  {
+    "id": "beneath-the-cross",
+    "number": 43,
+    "title": "Beneath the Cross of Jesus",
+    "author": "Elizabeth Clephane",
+    "year": 1868,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Beneath the cross of Jesus I fain would take my stand,\nThe shadow of a mighty rock within a weary land;\nA home within the wilderness, a rest upon the way,\nFrom the burning of the noontide heat, and the burden of the day."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Upon that cross of Jesus mine eye at times can see\nThe very dying form of One who suffered there for me;\nAnd from my stricken heart with tears two wonders I confess:\nThe wonders of redeeming love and my unworthiness."
+      },
+      {
+        "label": "Verse 3",
+        "text": "I take, O cross, thy shadow for my abiding place;\nI ask no other sunshine than the sunshine of His face;\nContent to let the world go by, to know no gain nor loss,\nMy sinful self my only shame, my glory all the cross."
+      }
+    ]
+  },
+  {
+    "id": "o-come-all-ye-faithful",
+    "number": 44,
+    "title": "O Come, All Ye Faithful",
+    "author": "John Wade",
+    "year": 1751,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "O come, all ye faithful, joyful and triumphant!\nO come ye, O come ye to Bethlehem;\nCome and behold Him, born the King of Angels:"
+      },
+      {
+        "label": "Chorus",
+        "text": "O come, let us adore Him,\nO come, let us adore Him,\nO come, let us adore Him, Christ the Lord."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Sing, choirs of angels, sing in exultation,\nSing, all ye citizens of Heaven above!\nGlory to God, glory in the highest:"
+      },
+      {
+        "label": "Verse 3",
+        "text": "Yea, Lord, we greet Thee, born this happy morning;\nJesus, to Thee be glory given!\nWord of the Father, now in flesh appearing:"
+      }
+    ]
+  },
+  {
+    "id": "joy-to-the-world",
+    "number": 45,
+    "title": "Joy to the World",
+    "author": "Isaac Watts",
+    "year": 1719,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Joy to the world, the Lord is come!\nLet earth receive her King;\nLet every heart prepare Him room,\nAnd heaven and nature sing."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Joy to the earth, the Savior reigns!\nLet men their songs employ;\nWhile fields and floods, rocks, hills and plains\nRepeat the sounding joy."
+      },
+      {
+        "label": "Verse 3",
+        "text": "No more let sins and sorrows grow,\nNor thorns infest the ground;\nHe comes to make His blessings flow\nFar as the curse is found."
+      },
+      {
+        "label": "Verse 4",
+        "text": "He rules the world with truth and grace,\nAnd makes the nations prove\nThe glories of His righteousness,\nAnd wonders of His love."
+      }
+    ]
+  },
+  {
+    "id": "silent-night",
+    "number": 46,
+    "title": "Silent Night",
+    "author": "Joseph Mohr",
+    "year": 1818,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Silent night, holy night,\nAll is calm, all is bright\nRound yon virgin mother and Child.\nHoly Infant, so tender and mild,\nSleep in heavenly peace."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Silent night, holy night,\nShepherds quake at the sight;\nGlories stream from heaven afar,\nHeavenly hosts sing Alleluia!\nChrist the Savior is born!"
+      },
+      {
+        "label": "Verse 3",
+        "text": "Silent night, holy night,\nSon of God, love's pure light;\nRadiant beams from Thy holy face\nWith the dawn of redeeming grace,\nJesus, Lord, at Thy birth."
+      }
+    ]
+  },
+  {
+    "id": "o-holy-night",
+    "number": 47,
+    "title": "O Holy Night",
+    "author": "Placide Cappeau",
+    "year": 1847,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "O holy night! The stars are brightly shining,\nIt is the night of our dear Savior's birth.\nLong lay the world in sin and error pining,\nTill He appeared and the soul felt its worth."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Led by the light of Faith serenely beaming,\nWith glowing hearts by His cradle we stand.\nSo led by light of a star sweetly gleaming,\nHere come the wise men from Orient land."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Truly He taught us to love one another;\nHis law is love and His gospel is peace.\nChains shall He break for the slave is our brother;\nAnd in His name all oppression shall cease."
+      }
+    ]
+  },
+  {
+    "id": "guide-me-o-thou",
+    "number": 48,
+    "title": "Guide Me, O Thou Great Jehovah",
+    "author": "William Williams",
+    "year": 1745,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Guide me, O Thou great Jehovah,\nPilgrim through this barren land.\nI am weak, but Thou art mighty;\nHold me with Thy powerful hand.\nBread of Heaven, Bread of Heaven,\nFeed me till I want no more."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Open now the crystal fountain,\nWhence the healing stream doth flow;\nLet the fire and cloudy pillar\nLead me all my journey through.\nStrong Deliverer, strong Deliverer,\nBe Thou still my Strength and Shield."
+      },
+      {
+        "label": "Verse 3",
+        "text": "When I tread the verge of Jordan,\nBid my anxious fears subside;\nDeath of deaths and hell's destruction,\nLand me safe on Canaan's side.\nSongs of praises, songs of praises,\nI will ever give to Thee."
+      }
+    ]
+  },
+  {
+    "id": "am-i-a-soldier",
+    "number": 49,
+    "title": "Am I a Soldier of the Cross",
+    "author": "Isaac Watts",
+    "year": 1724,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Am I a soldier of the cross,\nA follower of the Lamb,\nAnd shall I fear to own His cause,\nOr blush to speak His Name?"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Must I be carried to the skies\nOn flowery beds of ease,\nWhile others fought to win the prize,\nAnd sailed through bloody seas?"
+      },
+      {
+        "label": "Verse 3",
+        "text": "Are there no foes for me to face?\nMust I not stem the flood?\nIs this vile world a friend to grace,\nTo help me on to God?"
+      },
+      {
+        "label": "Verse 4",
+        "text": "Sure I must fight if I would reign;\nIncrease my courage, Lord.\nI'll bear the toil, endure the pain,\nSupported by Thy Word."
+      }
+    ]
+  },
+  {
+    "id": "savior-like-a-shepherd",
+    "number": 50,
+    "title": "Savior, Like a Shepherd Lead Us",
+    "author": "Dorothy Thrupp",
+    "year": 1836,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Savior, like a shepherd lead us,\nMuch we need Thy tender care;\nIn Thy pleasant pastures feed us,\nFor our use Thy folds prepare."
+      },
+      {
+        "label": "Verse 2",
+        "text": "We are Thine, Thou dost befriend us,\nBe the guardian of our way;\nKeep Thy flock, from sin defend us,\nSeek us when we go astray."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Thou hast promised to receive us,\nPoor and sinful though we be;\nThou hast mercy to relieve us,\nGrace to cleanse and power to free."
+      },
+      {
+        "label": "Verse 4",
+        "text": "Early let us seek Thy favor,\nEarly let us do Thy will;\nBlessed Lord and only Savior,\nWith Thy love our bosoms fill."
+      }
+    ]
+  },
+  {
+    "id": "all-creatures",
+    "number": 51,
+    "title": "All Creatures of Our God and King",
+    "author": "Francis of Assisi",
+    "year": 1225,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "All creatures of our God and King,\nLift up your voice and with us sing,\nAlleluia! Alleluia!\nThou burning sun with golden beam,\nThou silver moon with softer gleam!"
+      },
+      {
+        "label": "Chorus",
+        "text": "O praise Him! O praise Him!\nAlleluia! Alleluia! Alleluia!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Thou rushing wind that art so strong,\nYe clouds that sail in heaven along,\nO praise Him! Alleluia!\nThou rising moon, in praise rejoice,\nYe lights of evening, find a voice!"
+      },
+      {
+        "label": "Verse 3",
+        "text": "And all ye men of tender heart,\nForgiving others, take your part,\nO praise Him! Alleluia!\nYe who long pain and sorrow bear,\nPraise God and on Him cast your care!"
+      }
+    ]
+  },
+  {
+    "id": "immortal-invisible",
+    "number": 52,
+    "title": "Immortal, Invisible, God Only Wise",
+    "author": "Walter Smith",
+    "year": 1867,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Immortal, invisible, God only wise,\nIn light inaccessible hid from our eyes,\nMost blessed, most glorious, the Ancient of Days,\nAlmighty, victorious, Thy great Name we praise."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Unresting, unhasting, and silent as light,\nNor wanting, nor wasting, Thou rulest in might;\nThy justice like mountains high soaring above\nThy clouds which are fountains of goodness and love."
+      },
+      {
+        "label": "Verse 3",
+        "text": "To all, life Thou givest, to both great and small;\nIn all life Thou livest, the true life of all;\nWe blossom and flourish as leaves on the tree,\nAnd wither and perish, but naught changeth Thee."
+      }
+    ]
+  },
+  {
+    "id": "i-love-to-tell",
+    "number": 53,
+    "title": "I Love to Tell the Story",
+    "author": "Katherine Hankey",
+    "year": 1866,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "I love to tell the story of unseen things above,\nOf Jesus and His glory, of Jesus and His love.\nI love to tell the story, because I know 'tis true;\nIt satisfies my longings as nothing else can do."
+      },
+      {
+        "label": "Chorus",
+        "text": "I love to tell the story,\n'Twill be my theme in glory,\nTo tell the old, old story\nOf Jesus and His love."
+      },
+      {
+        "label": "Verse 2",
+        "text": "I love to tell the story; more wonderful it seems\nThan all the golden fancies of all our golden dreams.\nI love to tell the story, it did so much for me;\nAnd that is just the reason I tell it now to thee."
+      }
+    ]
+  },
+  {
+    "id": "there-is-a-fountain",
+    "number": 54,
+    "title": "There Is a Fountain Filled with Blood",
+    "author": "William Cowper",
+    "year": 1772,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "There is a fountain filled with blood drawn from Emmanuel's veins;\nAnd sinners plunged beneath that flood lose all their guilty stains."
+      },
+      {
+        "label": "Verse 2",
+        "text": "The dying thief rejoiced to see that fountain in his day;\nAnd there may I, though vile as he, wash all my sins away."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Dear dying Lamb, Thy precious blood shall never lose its power\nTill all the ransomed church of God be saved, to sin no more."
+      },
+      {
+        "label": "Verse 4",
+        "text": "E'er since, by faith, I saw the stream Thy flowing wounds supply,\nRedeeming love has been my theme, and shall be till I die."
+      }
+    ]
+  },
+  {
+    "id": "softly-and-tenderly",
+    "number": 55,
+    "title": "Softly and Tenderly",
+    "author": "Will Thompson",
+    "year": 1880,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Softly and tenderly Jesus is calling,\nCalling for you and for me;\nSee, on the portals He's waiting and watching,\nWatching for you and for me."
+      },
+      {
+        "label": "Chorus",
+        "text": "Come home, come home,\nYe who are weary, come home;\nEarnestly, tenderly, Jesus is calling,\nCalling, O sinner, come home!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Why should we tarry when Jesus is pleading,\nPleading for you and for me?\nWhy should we linger and heed not His mercies,\nMercies for you and for me?"
+      },
+      {
+        "label": "Verse 3",
+        "text": "O for the wonderful love He has promised,\nPromised for you and for me!\nThough we have sinned, He has mercy and pardon,\nPardon for you and for me."
+      }
+    ]
+  },
+  {
+    "id": "have-thine-own-way",
+    "number": 56,
+    "title": "Have Thine Own Way, Lord",
+    "author": "Adelaide Pollard",
+    "year": 1907,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Have Thine own way, Lord! Have Thine own way!\nThou art the Potter, I am the clay.\nMold me and make me after Thy will,\nWhile I am waiting, yielded and still."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Have Thine own way, Lord! Have Thine own way!\nSearch me and try me, Savior today!\nWash me just now, Lord, wash me just now,\nAs in Thy presence humbly I bow."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Have Thine own way, Lord! Have Thine own way!\nWounded and weary, help me I pray!\nPower, all power, surely is Thine!\nTouch me and heal me, Savior divine!"
+      },
+      {
+        "label": "Verse 4",
+        "text": "Have Thine own way, Lord! Have Thine own way!\nHold o'er my being absolute sway.\nFill with Thy Spirit till all shall see\nChrist only, always, living in me!"
+      }
+    ]
+  },
+  {
+    "id": "my-hope-is-built",
+    "number": 57,
+    "title": "My Hope Is Built on Nothing Less",
+    "author": "Edward Mote",
+    "year": 1834,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "My hope is built on nothing less\nThan Jesus' blood and righteousness;\nI dare not trust the sweetest frame,\nBut wholly lean on Jesus' name."
+      },
+      {
+        "label": "Chorus",
+        "text": "On Christ, the solid Rock, I stand;\nAll other ground is sinking sand,\nAll other ground is sinking sand."
+      },
+      {
+        "label": "Verse 2",
+        "text": "When darkness veils His lovely face,\nI rest on His unchanging grace;\nIn every high and stormy gale,\nMy anchor holds within the veil."
+      },
+      {
+        "label": "Verse 3",
+        "text": "His oath, His covenant, His blood,\nSupport me in the whelming flood;\nWhen all around my soul gives way,\nHe then is all my hope and stay."
+      },
+      {
+        "label": "Verse 4",
+        "text": "When He shall come with trumpet sound,\nOh, may I then in Him be found;\nDressed in His righteousness alone,\nFaultless to stand before the throne."
+      }
+    ]
+  },
+  {
+    "id": "amazing-love",
+    "number": 58,
+    "title": "O the Deep, Deep Love of Jesus",
+    "author": "Samuel Trevor Francis",
+    "year": 1875,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "O the deep, deep love of Jesus,\nVast, unmeasured, boundless, free!\nRolling as a mighty ocean\nIn its fullness over me!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "O the deep, deep love of Jesus,\nSpread His praise from shore to shore!\nHow He loveth, ever loveth,\nChangeth never, nevermore!"
+      },
+      {
+        "label": "Verse 3",
+        "text": "O the deep, deep love of Jesus,\nLove of every love the best!\n'Tis an ocean full of blessing,\n'Tis a haven giving rest!"
+      }
+    ]
+  },
+  {
+    "id": "wonderful-words",
+    "number": 59,
+    "title": "Wonderful Words of Life",
+    "author": "Philip Bliss",
+    "year": 1874,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Sing them over again to me,\nWonderful words of life;\nLet me more of their beauty see,\nWonderful words of life."
+      },
+      {
+        "label": "Chorus",
+        "text": "Beautiful words, wonderful words,\nWonderful words of life;\nBeautiful words, wonderful words,\nWonderful words of life."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Christ, the blessed One, gives to all\nWonderful words of life;\nSinner, list to the loving call,\nWonderful words of life."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Sweetly echo the gospel call,\nWonderful words of life;\nOffer pardon and peace to all,\nWonderful words of life."
+      }
+    ]
+  },
+  {
+    "id": "the-church-one-foundation",
+    "number": 60,
+    "title": "The Church's One Foundation",
+    "author": "Samuel Stone",
+    "year": 1866,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "The Church's one foundation is Jesus Christ her Lord;\nShe is His new creation by water and the Word.\nFrom heaven He came and sought her to be His holy bride;\nWith His own blood He bought her, and for her life He died."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Elect from every nation, yet one o'er all the earth;\nHer charter of salvation, one Lord, one faith, one birth;\nOne holy Name she blesses, partakes one holy food,\nAnd to one hope she presses, with every grace endued."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Though with a scornful wonder men see her sore oppressed,\nBy schisms rent asunder, by heresies distressed,\nYet saints their watch are keeping; their cry goes up, 'How long?'\nAnd soon the night of weeping shall be the morn of song."
+      }
+    ]
+  },
+  {
+    "id": "o-sacred-head",
+    "number": 61,
+    "title": "O Sacred Head, Now Wounded",
+    "author": "Bernard of Clairvaux",
+    "year": 1153,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "O sacred Head, now wounded, with grief and shame weighed down,\nNow scornfully surrounded with thorns, Thine only crown;\nO sacred Head, what glory, what bliss till now was Thine!\nYet, though despised and gory, I joy to call Thee mine."
+      },
+      {
+        "label": "Verse 2",
+        "text": "What Thou, my Lord, hast suffered, was all for sinners' gain;\nMine, mine was the transgression, but Thine the deadly pain.\nLo, here I fall, my Savior! 'Tis I deserve Thy place;\nLook on me with Thy favor, vouchsafe to me Thy grace."
+      },
+      {
+        "label": "Verse 3",
+        "text": "What language shall I borrow to thank Thee, dearest friend,\nFor this Thy dying sorrow, Thy pity without end?\nO make me Thine forever, and should I fainting be,\nLord, let me never, never outlive my love to Thee."
+      }
+    ]
+  },
+  {
+    "id": "sun-of-my-soul",
+    "number": 62,
+    "title": "Sun of My Soul",
+    "author": "John Keble",
+    "year": 1820,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Sun of my soul, Thou Savior dear,\nIt is not night if Thou be near;\nO may no earthborn cloud arise\nTo hide Thee from Thy servant's eyes."
+      },
+      {
+        "label": "Verse 2",
+        "text": "When the soft dews of kindly sleep\nMy wearied eyelids gently steep,\nBe my last thought, how sweet to rest\nForever on my Savior's breast."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Abide with me from morn till eve,\nFor without Thee I cannot live;\nAbide with me when night is nigh,\nFor without Thee I dare not die."
+      }
+    ]
+  },
+  {
+    "id": "count-your-blessings",
+    "number": 63,
+    "title": "Count Your Blessings",
+    "author": "Johnson Oatman Jr.",
+    "year": 1897,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "When upon life's billows you are tempest-tossed,\nWhen you are discouraged, thinking all is lost,\nCount your many blessings, name them one by one,\nAnd it will surprise you what the Lord hath done."
+      },
+      {
+        "label": "Chorus",
+        "text": "Count your blessings, name them one by one,\nCount your blessings, see what God hath done!\nCount your blessings, name them one by one,\nAnd it will surprise you what the Lord hath done."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Are you ever burdened with a load of care?\nDoes the cross seem heavy you are called to bear?\nCount your many blessings, every doubt will fly,\nAnd you will keep singing as the days go by."
+      }
+    ]
+  },
+  {
+    "id": "shall-we-gather",
+    "number": 64,
+    "title": "Shall We Gather at the River",
+    "author": "Robert Lowry",
+    "year": 1864,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Shall we gather at the river,\nWhere bright angel feet have trod,\nWith its crystal tide forever\nFlowing by the throne of God?"
+      },
+      {
+        "label": "Chorus",
+        "text": "Yes, we'll gather at the river,\nThe beautiful, the beautiful river;\nGather with the saints at the river\nThat flows by the throne of God."
+      },
+      {
+        "label": "Verse 2",
+        "text": "On the margin of the river,\nWashing up its silver spray,\nWe will walk and worship ever,\nAll the happy golden day."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Soon we'll reach the shining river,\nSoon our pilgrimage will cease;\nSoon our happy hearts will quiver\nWith the melody of peace."
+      }
+    ]
+  },
+  {
+    "id": "battle-hymn",
+    "number": 65,
+    "title": "Battle Hymn of the Republic",
+    "author": "Julia Ward Howe",
+    "year": 1861,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Mine eyes have seen the glory of the coming of the Lord;\nHe is trampling out the vintage where the grapes of wrath are stored;\nHe hath loosed the fateful lightning of His terrible swift sword:\nHis truth is marching on."
+      },
+      {
+        "label": "Chorus",
+        "text": "Glory, glory, hallelujah!\nGlory, glory, hallelujah!\nGlory, glory, hallelujah!\nHis truth is marching on."
+      },
+      {
+        "label": "Verse 2",
+        "text": "I have seen Him in the watch-fires of a hundred circling camps,\nThey have builded Him an altar in the evening dews and damps;\nI can read His righteous sentence by the dim and flaring lamps:\nHis day is marching on."
+      },
+      {
+        "label": "Verse 3",
+        "text": "He has sounded forth the trumpet that shall never call retreat;\nHe is sifting out the hearts of men before His judgment seat:\nOh, be swift, my soul, to answer Him! Be jubilant, my feet!\nOur God is marching on."
+      }
+    ]
+  },
+  {
+    "id": "jesus-paid-it-all",
+    "number": 66,
+    "title": "Jesus Paid It All",
+    "author": "Elvina Hall",
+    "year": 1865,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "I hear the Savior say,\n'Thy strength indeed is small;\nChild of weakness, watch and pray,\nFind in Me thine all in all.'"
+      },
+      {
+        "label": "Chorus",
+        "text": "Jesus paid it all,\nAll to Him I owe;\nSin had left a crimson stain,\nHe washed it white as snow."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Lord, now indeed I find\nThy power, and Thine alone,\nCan change the leper's spots\nAnd melt the heart of stone."
+      },
+      {
+        "label": "Verse 3",
+        "text": "For nothing good have I\nWhereby Thy grace to claim;\nI'll wash my garments white\nIn the blood of Calvary's Lamb."
+      }
+    ]
+  },
+  {
+    "id": "alas-and-did",
+    "number": 67,
+    "title": "Alas! And Did My Savior Bleed",
+    "author": "Isaac Watts",
+    "year": 1707,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Alas! and did my Savior bleed,\nAnd did my Sovereign die?\nWould He devote that sacred head\nFor such a worm as I?"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Was it for crimes that I had done\nHe groaned upon the tree?\nAmazing pity! Grace unknown!\nAnd love beyond degree!"
+      },
+      {
+        "label": "Verse 3",
+        "text": "Well might the sun in darkness hide\nAnd shut his glories in,\nWhen Christ, the mighty Maker, died\nFor man the creature's sin."
+      },
+      {
+        "label": "Verse 4",
+        "text": "But drops of grief can ne'er repay\nThe debt of love I owe:\nHere, Lord, I give myself away;\n'Tis all that I can do."
+      }
+    ]
+  },
+  {
+    "id": "come-ye-thankful",
+    "number": 68,
+    "title": "Come, Ye Thankful People, Come",
+    "author": "Henry Alford",
+    "year": 1844,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Come, ye thankful people, come,\nRaise the song of harvest home;\nAll is safely gathered in,\nEre the winter storms begin."
+      },
+      {
+        "label": "Verse 2",
+        "text": "All the world is God's own field,\nFruit unto His praise to yield;\nWheat and tares together sown,\nUnto joy or sorrow grown."
+      },
+      {
+        "label": "Verse 3",
+        "text": "For the Lord our God shall come,\nAnd shall take His harvest home;\nFrom His field shall in that day\nAll offenses purge away."
+      },
+      {
+        "label": "Verse 4",
+        "text": "Even so, Lord, quickly come\nTo Thy final harvest home;\nGather Thou Thy people in,\nFree from sorrow, free from sin."
+      }
+    ]
+  },
+  {
+    "id": "praise-to-lord-almighty",
+    "number": 69,
+    "title": "Praise to the Lord, the Almighty",
+    "author": "Joachim Neander",
+    "year": 1680,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Praise to the Lord, the Almighty, the King of creation!\nO my soul, praise Him, for He is thy health and salvation!\nAll ye who hear, now to His temple draw near;\nPraise Him in glad adoration."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Praise to the Lord, who o'er all things so wondrously reigneth,\nShelters thee under His wings, yea, so gently sustaineth!\nHast thou not seen how thy desires e'er have been\nGranted in what He ordaineth?"
+      },
+      {
+        "label": "Verse 3",
+        "text": "Praise to the Lord, who doth prosper thy work and defend thee;\nSurely His goodness and mercy here daily attend thee.\nPonder anew what the Almighty can do,\nIf with His love He befriend thee."
+      }
+    ]
+  },
+  {
+    "id": "whiter-than-snow",
+    "number": 70,
+    "title": "Whiter Than Snow",
+    "author": "James Nicholson",
+    "year": 1872,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Lord Jesus, I long to be perfectly whole;\nI want Thee forever to live in my soul.\nBreak down every idol, cast out every foe;\nNow wash me, and I shall be whiter than snow."
+      },
+      {
+        "label": "Chorus",
+        "text": "Whiter than snow, yes, whiter than snow.\nNow wash me, and I shall be whiter than snow."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Lord Jesus, let nothing unholy remain,\nApply Thine own blood and extract every stain;\nTo get this blest cleansing, I all things forego;\nNow wash me, and I shall be whiter than snow."
+      }
+    ]
+  },
+  {
+    "id": "o-come-o-come-emmanuel",
+    "number": 71,
+    "title": "O Come, O Come, Emmanuel",
+    "author": "Latin hymn, 12th century",
+    "year": 1100,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "O come, O come, Emmanuel,\nAnd ransom captive Israel,\nThat mourns in lonely exile here,\nUntil the Son of God appear."
+      },
+      {
+        "label": "Chorus",
+        "text": "Rejoice! Rejoice! Emmanuel\nShall come to thee, O Israel."
+      },
+      {
+        "label": "Verse 2",
+        "text": "O come, Thou Rod of Jesse, free\nThine own from Satan's tyranny;\nFrom depths of hell Thy people save,\nAnd give them victory o'er the grave."
+      },
+      {
+        "label": "Verse 3",
+        "text": "O come, Thou Dayspring, from on high,\nAnd cheer us by Thy drawing nigh;\nDisperse the gloomy clouds of night,\nAnd death's dark shadows put to flight."
+      }
+    ]
+  },
+  {
+    "id": "stand-up-for-jesus",
+    "number": 72,
+    "title": "Stand Up, Stand Up for Jesus",
+    "author": "George Duffield",
+    "year": 1858,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Stand up, stand up for Jesus, ye soldiers of the cross;\nLift high His royal banner, it must not suffer loss.\nFrom victory unto victory His army shall He lead,\nTill every foe is vanquished, and Christ is Lord indeed."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Stand up, stand up for Jesus, the trumpet call obey;\nForth to the mighty conflict, in this His glorious day.\nYe that are brave now serve Him against unnumbered foes;\nLet courage rise with danger, and strength to strength oppose."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Stand up, stand up for Jesus, stand in His strength alone;\nThe arm of flesh will fail you, ye dare not trust your own.\nPut on the gospel armor, each piece put on with prayer;\nWhere duty calls or danger, be never wanting there."
+      }
+    ]
+  },
+  {
+    "id": "we-gather-together",
+    "number": 73,
+    "title": "We Gather Together",
+    "author": "Netherlands folk hymn",
+    "year": 1597,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "We gather together to ask the Lord's blessing;\nHe chastens and hastens His will to make known;\nThe wicked oppressing now cease from distressing.\nSing praises to His Name; He forgets not His own."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Beside us to guide us, our God with us joining,\nOrdaining, maintaining His kingdom divine;\nSo from the beginning the fight we were winning;\nThou, Lord, were at our side, all glory be Thine!"
+      },
+      {
+        "label": "Verse 3",
+        "text": "We all do extol Thee, Thou Leader triumphant,\nAnd pray that Thou still our Defender wilt be;\nLet Thy congregation escape tribulation;\nThy Name be ever praised! O Lord, make us free!"
+      }
+    ]
+  },
+  {
+    "id": "in-the-garden",
+    "number": 74,
+    "title": "In the Garden",
+    "author": "C. Austin Miles",
+    "year": 1912,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "I come to the garden alone,\nWhile the dew is still on the roses;\nAnd the voice I hear falling on my ear\nThe Son of God discloses."
+      },
+      {
+        "label": "Chorus",
+        "text": "And He walks with me, and He talks with me,\nAnd He tells me I am His own;\nAnd the joy we share as we tarry there,\nNone other has ever known."
+      },
+      {
+        "label": "Verse 2",
+        "text": "He speaks, and the sound of His voice\nIs so sweet the birds hush their singing,\nAnd the melody that He gave to me\nWithin my heart is ringing."
+      },
+      {
+        "label": "Verse 3",
+        "text": "I'd stay in the garden with Him,\nThough the night around me be falling,\nBut He bids me go; through the voice of woe\nHis voice to me is calling."
+      }
+    ]
+  },
+  {
+    "id": "for-the-beauty",
+    "number": 75,
+    "title": "For the Beauty of the Earth",
+    "author": "Folliott Pierpoint",
+    "year": 1864,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "For the beauty of the earth,\nFor the glory of the skies,\nFor the love which from our birth\nOver and around us lies."
+      },
+      {
+        "label": "Chorus",
+        "text": "Lord of all, to Thee we raise,\nThis our hymn of grateful praise."
+      },
+      {
+        "label": "Verse 2",
+        "text": "For the beauty of each hour,\nOf the day and of the night,\nHill and vale, and tree and flower,\nSun and moon, and stars of light."
+      },
+      {
+        "label": "Verse 3",
+        "text": "For the joy of human love,\nBrother, sister, parent, child,\nFriends on earth and friends above,\nFor all gentle thoughts and mild."
+      }
+    ]
+  },
+  {
+    "id": "god-of-our-fathers",
+    "number": 76,
+    "title": "God of Our Fathers",
+    "author": "Daniel Roberts",
+    "year": 1876,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "God of our fathers, whose almighty hand\nLeads forth in beauty all the starry band\nOf shining worlds in splendor through the skies,\nOur grateful songs before Thy throne arise."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Thy love divine hath led us in the past;\nIn this free land by Thee our lot is cast;\nBe Thou our Ruler, Guardian, Guide, and Stay,\nThy Word our law, Thy paths our chosen way."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Refresh Thy people on their toilsome way,\nLead us from night to never-ending day;\nFill all our lives with love and grace divine,\nAnd glory, laud, and praise be ever Thine."
+      }
+    ]
+  },
+  {
+    "id": "amazing-jesus",
+    "number": 77,
+    "title": "Jesus, the Very Thought of Thee",
+    "author": "Bernard of Clairvaux",
+    "year": 1150,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Jesus, the very thought of Thee\nWith sweetness fills the breast;\nBut sweeter far Thy face to see,\nAnd in Thy presence rest."
+      },
+      {
+        "label": "Verse 2",
+        "text": "No voice can sing, no heart can frame,\nNor can the memory find\nA sweeter sound than Jesus' name,\nThe Savior of mankind."
+      },
+      {
+        "label": "Verse 3",
+        "text": "O hope of every contrite heart,\nO joy of all the meek,\nTo those who fall, how kind Thou art!\nHow good to those who seek!"
+      }
+    ]
+  },
+  {
+    "id": "blest-be-the-tie",
+    "number": 78,
+    "title": "Blest Be the Tie That Binds",
+    "author": "John Fawcett",
+    "year": 1782,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Blest be the tie that binds\nOur hearts in Christian love;\nThe fellowship of kindred minds\nIs like to that above."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Before our Father's throne\nWe pour our ardent prayers;\nOur fears, our hopes, our aims are one,\nOur comforts and our cares."
+      },
+      {
+        "label": "Verse 3",
+        "text": "We share each other's woes,\nOur mutual burdens bear;\nAnd often for each other flows\nThe sympathizing tear."
+      },
+      {
+        "label": "Verse 4",
+        "text": "When we asunder part,\nIt gives us inward pain;\nBut we shall still be joined in heart,\nAnd hope to meet again."
+      }
+    ]
+  },
+  {
+    "id": "day-by-day",
+    "number": 79,
+    "title": "Day by Day",
+    "author": "Carolina Sandell Berg",
+    "year": 1865,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Day by day and with each passing moment,\nStrength I find to meet my trials here;\nTrusting in my Father's wise bestowment,\nI've no cause for worry or for fear."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Every day the Lord Himself is near me\nWith a special mercy for each hour;\nAll my cares He fain would bear, and cheer me,\nHe whose name is Counselor and Power."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Help me then in every tribulation\nSo to trust Thy promises, O Lord,\nThat I lose not faith's sweet consolation\nOffered me within Thy holy Word."
+      }
+    ]
+  },
+  {
+    "id": "the-solid-rock",
+    "number": 80,
+    "title": "The Solid Rock",
+    "author": "Edward Mote",
+    "year": 1834,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "My hope is built on nothing less\nThan Jesus' blood and righteousness;\nI dare not trust the sweetest frame,\nBut wholly lean on Jesus' name."
+      },
+      {
+        "label": "Chorus",
+        "text": "On Christ, the solid Rock, I stand;\nAll other ground is sinking sand."
+      },
+      {
+        "label": "Verse 2",
+        "text": "When darkness veils His lovely face,\nI rest on His unchanging grace;\nIn every high and stormy gale,\nMy anchor holds within the veil."
+      },
+      {
+        "label": "Verse 3",
+        "text": "When He shall come with trumpet sound,\nOh, may I then in Him be found;\nDressed in His righteousness alone,\nFaultless to stand before the throne."
+      }
+    ]
+  },
+  {
+    "id": "we-three-kings",
+    "number": 81,
+    "title": "We Three Kings",
+    "author": "John Henry Hopkins Jr.",
+    "year": 1857,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "We three kings of Orient are;\nBearing gifts we traverse afar,\nField and fountain, moor and mountain,\nFollowing yonder star."
+      },
+      {
+        "label": "Chorus",
+        "text": "O star of wonder, star of night,\nStar with royal beauty bright,\nWestward leading, still proceeding,\nGuide us to thy perfect light."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Born a King on Bethlehem's plain,\nGold I bring to crown Him again,\nKing forever, ceasing never,\nOver us all to reign."
+      }
+    ]
+  },
+  {
+    "id": "hark-the-herald",
+    "number": 82,
+    "title": "Hark! The Herald Angels Sing",
+    "author": "Charles Wesley",
+    "year": 1739,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Hark! the herald angels sing,\nGlory to the newborn King!\nPeace on earth and mercy mild,\nGod and sinners reconciled!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Christ, by highest heaven adored;\nChrist the everlasting Lord;\nLate in time, behold Him come,\nOffspring of a virgin's womb."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Hail the heaven-born Prince of Peace!\nHail the Sun of Righteousness!\nLight and life to all He brings,\nRisen with healing in His wings."
+      }
+    ]
+  },
+  {
+    "id": "the-first-noel",
+    "number": 83,
+    "title": "The First Noel",
+    "author": "Traditional English",
+    "year": 1823,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "The first Noel the angel did say\nWas to certain poor shepherds in fields as they lay;\nIn fields where they lay keeping their sheep,\nOn a cold winter's night that was so deep."
+      },
+      {
+        "label": "Chorus",
+        "text": "Noel, Noel, Noel, Noel,\nBorn is the King of Israel."
+      },
+      {
+        "label": "Verse 2",
+        "text": "They looked up and saw a star\nShining in the east beyond them far,\nAnd to the earth it gave great light,\nAnd so it continued both day and night."
+      }
+    ]
+  },
+  {
+    "id": "o-little-town",
+    "number": 84,
+    "title": "O Little Town of Bethlehem",
+    "author": "Phillips Brooks",
+    "year": 1868,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "O little town of Bethlehem,\nHow still we see thee lie!\nAbove thy deep and dreamless sleep\nThe silent stars go by."
+      },
+      {
+        "label": "Verse 2",
+        "text": "For Christ is born of Mary,\nAnd gathered all above,\nWhile mortals sleep, the angels keep\nTheir watch of wondering love."
+      },
+      {
+        "label": "Verse 3",
+        "text": "How silently, how silently,\nThe wondrous gift is given!\nSo God imparts to human hearts\nThe blessings of His heaven."
+      }
+    ]
+  },
+  {
+    "id": "it-came-upon",
+    "number": 85,
+    "title": "It Came Upon the Midnight Clear",
+    "author": "Edmund Sears",
+    "year": 1849,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "It came upon the midnight clear,\nThat glorious song of old,\nFrom angels bending near the earth,\nTo touch their harps of gold."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Still through the cloven skies they come\nWith peaceful wings unfurled,\nAnd still their heavenly music floats\nO'er all the weary world."
+      },
+      {
+        "label": "Verse 3",
+        "text": "For lo! the days are hastening on,\nBy prophet seen of old,\nWhen with the ever-circling years\nShall come the time foretold."
+      }
+    ]
+  },
+  {
+    "id": "were-you-there",
+    "number": 86,
+    "title": "Were You There",
+    "author": "African American spiritual",
+    "year": 1899,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Were you there when they crucified my Lord?\nWere you there when they crucified my Lord?\nOh! Sometimes it causes me to tremble, tremble, tremble.\nWere you there when they crucified my Lord?"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Were you there when they nailed Him to the tree?\nWere you there when they nailed Him to the tree?\nOh! Sometimes it causes me to tremble, tremble, tremble.\nWere you there when they nailed Him to the tree?"
+      },
+      {
+        "label": "Verse 3",
+        "text": "Were you there when they laid Him in the tomb?\nWere you there when they laid Him in the tomb?\nOh! Sometimes it causes me to tremble, tremble, tremble.\nWere you there when they laid Him in the tomb?"
+      }
+    ]
+  },
+  {
+    "id": "swing-low",
+    "number": 87,
+    "title": "Swing Low, Sweet Chariot",
+    "author": "African American spiritual",
+    "year": 1862,
+    "verses": [
+      {
+        "label": "Chorus",
+        "text": "Swing low, sweet chariot,\nComing for to carry me home.\nSwing low, sweet chariot,\nComing for to carry me home."
+      },
+      {
+        "label": "Verse 1",
+        "text": "I looked over Jordan, and what did I see,\nComing for to carry me home?\nA band of angels coming after me,\nComing for to carry me home."
+      },
+      {
+        "label": "Verse 2",
+        "text": "If you get there before I do,\nComing for to carry me home,\nTell all my friends I'm coming too,\nComing for to carry me home."
+      }
+    ]
+  },
+  {
+    "id": "go-tell-it",
+    "number": 88,
+    "title": "Go Tell It on the Mountain",
+    "author": "John Wesley Work Jr.",
+    "year": 1865,
+    "verses": [
+      {
+        "label": "Chorus",
+        "text": "Go, tell it on the mountain,\nOver the hills and everywhere;\nGo, tell it on the mountain,\nThat Jesus Christ is born."
+      },
+      {
+        "label": "Verse 1",
+        "text": "While shepherds kept their watching\nO'er silent flocks by night,\nBehold throughout the heavens\nThere shone a holy light."
+      },
+      {
+        "label": "Verse 2",
+        "text": "The shepherds feared and trembled,\nWhen lo! above the earth,\nRang out the angel chorus\nThat hailed the Savior's birth."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Down in a lowly manger\nThe humble Christ was born,\nAnd God sent us salvation\nThat blessed Christmas morn."
+      }
+    ]
+  },
+  {
+    "id": "what-child-is-this",
+    "number": 89,
+    "title": "What Child Is This",
+    "author": "William Dix",
+    "year": 1865,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "What Child is this, who, laid to rest,\nOn Mary's lap is sleeping?\nWhom angels greet with anthems sweet,\nWhile shepherds watch are keeping?"
+      },
+      {
+        "label": "Chorus",
+        "text": "This, this is Christ the King,\nWhom shepherds guard and angels sing;\nHaste, haste to bring Him laud,\nThe Babe, the Son of Mary!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Why lies He in such mean estate,\nWhere ox and ass are feeding?\nGood Christian, fear; for sinners here\nThe silent Word is pleading."
+      }
+    ]
+  },
+  {
+    "id": "now-thank-we-all",
+    "number": 90,
+    "title": "Now Thank We All Our God",
+    "author": "Martin Rinkart",
+    "year": 1636,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Now thank we all our God, with heart and hands and voices,\nWho wondrous things has done, in whom this world rejoices;\nWho from our mothers' arms has blessed us on our way\nWith countless gifts of love, and still is ours today."
+      },
+      {
+        "label": "Verse 2",
+        "text": "O may this bounteous God through all our life be near us,\nWith ever joyful hearts and blessed peace to cheer us;\nAnd keep us in His grace, and guide us when perplexed;\nAnd free us from all ills, in this world and the next!"
+      },
+      {
+        "label": "Verse 3",
+        "text": "All praise and thanks to God the Father now be given;\nThe Son and Him who reigns with Them in highest Heaven;\nThe one eternal God, whom earth and Heaven adore;\nFor thus it was, is now, and shall be evermore."
+      }
+    ]
+  },
+  {
+    "id": "god-be-with-you",
+    "number": 91,
+    "title": "God Be with You Till We Meet Again",
+    "author": "Jeremiah Rankin",
+    "year": 1880,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "God be with you till we meet again;\nBy His counsels guide, uphold you;\nWith His sheep securely fold you.\nGod be with you till we meet again."
+      },
+      {
+        "label": "Chorus",
+        "text": "Till we meet, till we meet,\nTill we meet at Jesus' feet,\nTill we meet, till we meet,\nGod be with you till we meet again."
+      },
+      {
+        "label": "Verse 2",
+        "text": "God be with you till we meet again;\n'Neath His wings protecting hide you,\nDaily manna still provide you.\nGod be with you till we meet again."
+      }
+    ]
+  },
+  {
+    "id": "there-is-power",
+    "number": 92,
+    "title": "There Is Power in the Blood",
+    "author": "Lewis Jones",
+    "year": 1899,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Would you be free from the burden of sin?\nThere's power in the blood, power in the blood;\nWould you o'er evil a victory win?\nThere's wonderful power in the blood."
+      },
+      {
+        "label": "Chorus",
+        "text": "There is power, power, wonder-working power\nIn the blood of the Lamb;\nThere is power, power, wonder-working power\nIn the precious blood of the Lamb."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Would you be free from your passion and pride?\nThere's power in the blood, power in the blood;\nCome for a cleansing to Calvary's tide;\nThere's wonderful power in the blood."
+      }
+    ]
+  },
+  {
+    "id": "at-the-cross",
+    "number": 93,
+    "title": "At the Cross",
+    "author": "Isaac Watts & Ralph Hudson",
+    "year": 1885,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Alas! and did my Savior bleed,\nAnd did my Sovereign die!\nWould He devote that sacred head\nFor sinners such as I?"
+      },
+      {
+        "label": "Chorus",
+        "text": "At the cross, at the cross where I first saw the light,\nAnd the burden of my heart rolled away,\nIt was there by faith I received my sight,\nAnd now I am happy all the day!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Was it for crimes that I had done\nHe groaned upon the tree?\nAmazing pity! Grace unknown!\nAnd love beyond degree!"
+      }
+    ]
+  },
+  {
+    "id": "higher-ground",
+    "number": 94,
+    "title": "Higher Ground",
+    "author": "Johnson Oatman Jr.",
+    "year": 1898,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "I'm pressing on the upward way,\nNew heights I'm gaining every day;\nStill praying as I'm onward bound,\nLord, plant my feet on higher ground."
+      },
+      {
+        "label": "Chorus",
+        "text": "Lord, lift me up and let me stand,\nBy faith, on Heaven's tableland,\nA higher plane than I have found;\nLord, plant my feet on higher ground."
+      },
+      {
+        "label": "Verse 2",
+        "text": "My heart has no desire to stay\nWhere doubts arise and fears dismay;\nThough some may dwell where those abound,\nMy prayer, my aim, is higher ground."
+      }
+    ]
+  },
+  {
+    "id": "turn-your-eyes",
+    "number": 95,
+    "title": "Turn Your Eyes Upon Jesus",
+    "author": "Helen Lemmel",
+    "year": 1922,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "O soul, are you weary and troubled?\nNo light in the darkness you see?\nThere's light for a look at the Savior,\nAnd life more abundant and free!"
+      },
+      {
+        "label": "Chorus",
+        "text": "Turn your eyes upon Jesus,\nLook full in His wonderful face,\nAnd the things of earth will grow strangely dim,\nIn the light of His glory and grace."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Through death into life everlasting\nHe passed, and we follow Him there;\nOver us sin no more hath dominion—\nFor more than conquerors we are!"
+      }
+    ]
+  },
+  {
+    "id": "nothing-but-the-blood",
+    "number": 96,
+    "title": "Nothing but the Blood",
+    "author": "Robert Lowry",
+    "year": 1876,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "What can wash away my sin?\nNothing but the blood of Jesus;\nWhat can make me whole again?\nNothing but the blood of Jesus."
+      },
+      {
+        "label": "Chorus",
+        "text": "Oh! precious is the flow\nThat makes me white as snow;\nNo other fount I know,\nNothing but the blood of Jesus."
+      },
+      {
+        "label": "Verse 2",
+        "text": "For my pardon, this I see,\nNothing but the blood of Jesus;\nFor my cleansing this my plea,\nNothing but the blood of Jesus."
+      }
+    ]
+  },
+  {
+    "id": "deep-river",
+    "number": 97,
+    "title": "Deep River",
+    "author": "African American spiritual",
+    "year": 1875,
+    "verses": [
+      {
+        "label": "Chorus",
+        "text": "Deep river, my home is over Jordan.\nDeep river, Lord, I want to cross over into campground."
+      },
+      {
+        "label": "Verse 1",
+        "text": "Oh, don't you want to go to that gospel feast,\nThat promised land where all is peace?\nDeep river, Lord, I want to cross over into campground."
+      }
+    ]
+  },
+  {
+    "id": "rescue-the-perishing",
+    "number": 98,
+    "title": "Rescue the Perishing",
+    "author": "Fanny Crosby",
+    "year": 1869,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Rescue the perishing, care for the dying,\nSnatch them in pity from sin and the grave;\nWeep o'er the erring one, lift up the fallen,\nTell them of Jesus, the mighty to save."
+      },
+      {
+        "label": "Chorus",
+        "text": "Rescue the perishing, care for the dying,\nJesus is merciful, Jesus will save."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Though they are slighting Him, still He is waiting,\nWaiting the penitent child to receive;\nPlead with them earnestly, plead with them gently;\nHe will forgive if they only believe."
+      }
+    ]
+  },
+  {
+    "id": "trust-and-obey",
+    "number": 99,
+    "title": "Trust and Obey",
+    "author": "John Sammis",
+    "year": 1887,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "When we walk with the Lord in the light of His Word,\nWhat a glory He sheds on our way!\nWhile we do His good will, He abides with us still,\nAnd with all who will trust and obey."
+      },
+      {
+        "label": "Chorus",
+        "text": "Trust and obey, for there's no other way\nTo be happy in Jesus, but to trust and obey."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Not a burden we bear, not a sorrow we share,\nBut our toil He doth richly repay;\nNot a grief or a loss, not a frown or a cross,\nBut is blest if we trust and obey."
+      }
+    ]
+  },
+  {
+    "id": "tell-me-the-old-story",
+    "number": 100,
+    "title": "Tell Me the Old, Old Story",
+    "author": "Katherine Hankey",
+    "year": 1866,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Tell me the old, old story of unseen things above,\nOf Jesus and His glory, of Jesus and His love.\nTell me the story simply, as to a little child,\nFor I am weak and weary, and helpless and defiled."
+      },
+      {
+        "label": "Chorus",
+        "text": "Tell me the old, old story,\nTell me the old, old story,\nTell me the old, old story,\nOf Jesus and His love."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Tell me the story slowly, that I may take it in,\nThat wonderful redemption, God's remedy for sin.\nTell me the story often, for I forget so soon;\nThe early dew of morning has passed away at noon."
+      }
+    ]
+  },
+  {
+    "id": "revive-us-again",
+    "number": 101,
+    "title": "Revive Us Again",
+    "author": "William Mackay",
+    "year": 1863,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "We praise Thee, O God! For the Son of Thy love,\nFor Jesus who died, and is now gone above."
+      },
+      {
+        "label": "Chorus",
+        "text": "Hallelujah! Thine the glory.\nHallelujah! Amen.\nHallelujah! Thine the glory.\nRevive us again."
+      },
+      {
+        "label": "Verse 2",
+        "text": "We praise Thee, O God! For Thy Spirit of light,\nWho hath shown us our Savior, and scattered our night."
+      }
+    ]
+  },
+  {
+    "id": "eternal-father",
+    "number": 102,
+    "title": "Eternal Father, Strong to Save",
+    "author": "William Whiting",
+    "year": 1860,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Eternal Father, strong to save,\nWhose arm hath bound the restless wave,\nWho bidd'st the mighty ocean deep\nIts own appointed limits keep."
+      },
+      {
+        "label": "Verse 2",
+        "text": "O Christ! Whose voice the waters heard\nAnd hushed their raging at Thy word,\nWho walkedst on the foaming deep,\nAnd calm amidst its rage didst sleep."
+      },
+      {
+        "label": "Verse 3",
+        "text": "O Trinity of love and power!\nOur brethren shield in danger's hour;\nFrom rock and tempest, fire and foe,\nProtect them wheresoe'er they go."
+      }
+    ]
+  },
+  {
+    "id": "tis-so-sweet",
+    "number": 103,
+    "title": "'Tis So Sweet to Trust in Jesus",
+    "author": "Louisa Stead",
+    "year": 1882,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "'Tis so sweet to trust in Jesus,\nJust to take Him at His Word;\nJust to rest upon His promise,\nJust to know, 'Thus saith the Lord!'"
+      },
+      {
+        "label": "Chorus",
+        "text": "Jesus, Jesus, how I trust Him!\nHow I've proved Him o'er and o'er;\nJesus, Jesus, precious Jesus!\nO for grace to trust Him more!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "O how sweet to trust in Jesus,\nJust to trust His cleansing blood;\nAnd in simple faith to plunge me\n'Neath the healing, cleansing flood!"
+      }
+    ]
+  },
+  {
+    "id": "bring-them-in",
+    "number": 104,
+    "title": "Bring Them In",
+    "author": "Alexcenah Thomas",
+    "year": 1885,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Hark! 'tis the Shepherd's voice I hear,\nOut in the desert dark and drear,\nCalling the sheep who've gone astray\nFar from the Shepherd's fold away."
+      },
+      {
+        "label": "Chorus",
+        "text": "Bring them in, bring them in,\nBring them in from the fields of sin;\nBring them in, bring them in,\nBring the wandering ones to Jesus."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Who'll go and help this Shepherd kind,\nHelp Him the wandering ones to find?\nWho'll bring the lost ones to the fold,\nWhere they'll be sheltered from the cold?"
+      }
+    ]
+  },
+  {
+    "id": "he-leadeth-me",
+    "number": 105,
+    "title": "He Leadeth Me",
+    "author": "Joseph Gilmore",
+    "year": 1862,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "He leadeth me, O blessed thought!\nO words with heavenly comfort fraught!\nWhate'er I do, where'er I be,\nStill 'tis God's hand that leadeth me."
+      },
+      {
+        "label": "Chorus",
+        "text": "He leadeth me, He leadeth me,\nBy His own hand He leadeth me;\nHis faithful follower I would be,\nFor by His hand He leadeth me."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Sometimes mid scenes of deepest gloom,\nSometimes where Eden's bowers bloom,\nBy waters still, o'er troubled sea,\nStill 'tis His hand that leadeth me."
+      }
+    ]
+  },
+  {
+    "id": "draw-me-nearer",
+    "number": 106,
+    "title": "I Am Thine, O Lord (Draw Me Nearer)",
+    "author": "Fanny Crosby",
+    "year": 1875,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "I am Thine, O Lord, I have heard Thy voice,\nAnd it told Thy love to me;\nBut I long to rise in the arms of faith\nAnd be closer drawn to Thee."
+      },
+      {
+        "label": "Chorus",
+        "text": "Draw me nearer, nearer, blessed Lord,\nTo the cross where Thou hast died.\nDraw me nearer, nearer, nearer, blessed Lord,\nTo Thy precious, bleeding side."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Consecrate me now to Thy service, Lord,\nBy the power of grace divine;\nLet my soul look up with a steadfast hope,\nAnd my will be lost in Thine."
+      }
+    ]
+  },
+  {
+    "id": "o-god-our-help",
+    "number": 107,
+    "title": "O God, Our Help in Ages Past",
+    "author": "Isaac Watts",
+    "year": 1719,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "O God, our help in ages past,\nOur hope for years to come,\nOur shelter from the stormy blast,\nAnd our eternal home."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Under the shadow of Thy throne\nStill may we dwell secure;\nSufficient is Thine arm alone,\nAnd our defense is sure."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Before the hills in order stood,\nOr earth received her frame,\nFrom everlasting Thou art God,\nTo endless years the same."
+      },
+      {
+        "label": "Verse 4",
+        "text": "O God, our help in ages past,\nOur hope for years to come;\nBe Thou our guide while life shall last,\nAnd our eternal home."
+      }
+    ]
+  },
+  {
+    "id": "amazing-grace-2",
+    "number": 108,
+    "title": "Glorious Things of Thee Are Spoken",
+    "author": "John Newton",
+    "year": 1779,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Glorious things of thee are spoken,\nZion, city of our God;\nHe whose word cannot be broken\nFormed thee for His own abode."
+      },
+      {
+        "label": "Verse 2",
+        "text": "See, the streams of living waters,\nSpringing from eternal love,\nWell supply thy sons and daughters\nAnd all fear of want remove."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Round each habitation hovering,\nSee the cloud and fire appear\nFor a glory and a covering,\nShowing that the Lord is near!"
+      }
+    ]
+  },
+  {
+    "id": "oh-happy-day",
+    "number": 109,
+    "title": "O Happy Day",
+    "author": "Philip Doddridge",
+    "year": 1755,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "O happy day, that fixed my choice\nOn Thee, my Savior and my God!\nWell may this glowing heart rejoice,\nAnd tell its raptures all abroad."
+      },
+      {
+        "label": "Chorus",
+        "text": "Happy day, happy day, when Jesus washed my sins away!\nHe taught me how to watch and pray, and live rejoicing every day.\nHappy day, happy day, when Jesus washed my sins away."
+      },
+      {
+        "label": "Verse 2",
+        "text": "O happy bond, that seals my vows\nTo Him who merits all my love!\nLet cheerful anthems fill His house,\nWhile to that sacred shrine I move."
+      }
+    ]
+  },
+  {
+    "id": "in-christ-alone-old",
+    "number": 110,
+    "title": "There Is a Name I Love to Hear",
+    "author": "Frederick Whitfield",
+    "year": 1855,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "There is a name I love to hear,\nI love to sing its worth;\nIt sounds like music in my ear,\nThe sweetest name on earth."
+      },
+      {
+        "label": "Chorus",
+        "text": "Oh, how I love Jesus,\nOh, how I love Jesus,\nOh, how I love Jesus,\nBecause He first loved me!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "It tells me of a Savior's love,\nWho died to set me free;\nIt tells me of His precious blood,\nThe sinner's perfect plea."
+      }
+    ]
+  },
+  {
+    "id": "since-jesus-came",
+    "number": 111,
+    "title": "Since Jesus Came Into My Heart",
+    "author": "Rufus McDaniel",
+    "year": 1914,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "What a wonderful change in my life has been wrought\nSince Jesus came into my heart!\nI have light in my soul for which long I had sought,\nSince Jesus came into my heart!"
+      },
+      {
+        "label": "Chorus",
+        "text": "Since Jesus came into my heart,\nSince Jesus came into my heart,\nFloods of joy o'er my soul like the sea billows roll,\nSince Jesus came into my heart."
+      },
+      {
+        "label": "Verse 2",
+        "text": "I have ceased from my wandering and going astray,\nSince Jesus came into my heart!\nAnd my sins, which were many, are all washed away,\nSince Jesus came into my heart!"
+      }
+    ]
+  },
+  {
+    "id": "o-happy-day-2",
+    "number": 112,
+    "title": "He Lives",
+    "author": "Alfred Ackley",
+    "year": 1933,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "I serve a risen Savior, He's in the world today;\nI know that He is living, whatever men may say."
+      },
+      {
+        "label": "Chorus",
+        "text": "He lives, He lives, Christ Jesus lives today!\nHe walks with me and talks with me along life's narrow way.\nHe lives, He lives, salvation to impart!\nYou ask me how I know He lives? He lives within my heart."
+      }
+    ]
+  },
+  {
+    "id": "oh-how-i-love",
+    "number": 113,
+    "title": "Wonderful Grace of Jesus",
+    "author": "Haldor Lillenas",
+    "year": 1918,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Wonderful grace of Jesus,\nGreater than all my sin;\nHow shall my tongue describe it,\nWhere shall its praise begin?"
+      },
+      {
+        "label": "Chorus",
+        "text": "Wonderful the matchless grace of Jesus,\nDeeper than the mighty rolling sea;\nHigher than the mountain, sparkling like a fountain,\nAll sufficient grace for even me."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Wonderful grace of Jesus,\nReaching to all the lost,\nBy it I have been pardoned,\nSaved to the uttermost."
+      }
+    ]
+  },
+  {
+    "id": "moment-by-moment",
+    "number": 114,
+    "title": "Moment by Moment",
+    "author": "Daniel Whittle",
+    "year": 1893,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Dying with Jesus, by death reckoned mine;\nLiving with Jesus, a new life divine;\nLooking to Jesus till glory doth shine,\nMoment by moment, O Lord, I am Thine."
+      },
+      {
+        "label": "Chorus",
+        "text": "Moment by moment I'm kept in His love;\nMoment by moment I've life from above;\nLooking to Jesus till glory doth shine;\nMoment by moment, O Lord, I am Thine."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Never a trial that He is not there,\nNever a burden that He doth not bear,\nNever a sorrow that He doth not share,\nMoment by moment, I'm under His care."
+      }
+    ]
+  },
+  {
+    "id": "angels-we-have-heard",
+    "number": 115,
+    "title": "Angels We Have Heard on High",
+    "author": "French carol",
+    "year": 1862,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Angels we have heard on high\nSweetly singing o'er the plains,\nAnd the mountains in reply\nEchoing their joyous strains."
+      },
+      {
+        "label": "Chorus",
+        "text": "Gloria, in excelsis Deo!\nGloria, in excelsis Deo!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Shepherds, why this jubilee?\nWhy your joyous strains prolong?\nWhat the gladsome tidings be\nWhich inspire your heavenly song?"
+      },
+      {
+        "label": "Verse 3",
+        "text": "Come to Bethlehem and see\nChrist whose birth the angels sing;\nCome, adore on bended knee,\nChrist the Lord, the newborn King."
+      }
+    ]
+  },
+  {
+    "id": "near-to-the-heart",
+    "number": 116,
+    "title": "Near to the Heart of God",
+    "author": "Cleland McAfee",
+    "year": 1903,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "There is a place of quiet rest,\nNear to the heart of God;\nA place where sin cannot molest,\nNear to the heart of God."
+      },
+      {
+        "label": "Chorus",
+        "text": "O Jesus, blest Redeemer,\nSent from the heart of God,\nHold us who wait before Thee\nNear to the heart of God."
+      },
+      {
+        "label": "Verse 2",
+        "text": "There is a place of comfort sweet,\nNear to the heart of God;\nA place where we our Savior meet,\nNear to the heart of God."
+      }
+    ]
+  },
+  {
+    "id": "jesus-savior-pilot",
+    "number": 117,
+    "title": "Jesus, Savior, Pilot Me",
+    "author": "Edward Hopper",
+    "year": 1871,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Jesus, Savior, pilot me\nOver life's tempestuous sea;\nUnknown waves before me roll,\nHiding rock and treacherous shoal."
+      },
+      {
+        "label": "Verse 2",
+        "text": "As a mother stills her child,\nThou canst hush the ocean wild;\nBoisterous waves obey Thy will,\nWhen Thou sayest to them, 'Be still!'"
+      },
+      {
+        "label": "Verse 3",
+        "text": "When at last I near the shore,\nAnd the fearful breakers roar\n'Twixt me and the peaceful rest,\nThen, while leaning on Thy breast."
+      }
+    ]
+  },
+  {
+    "id": "more-love-to-thee",
+    "number": 118,
+    "title": "More Love to Thee, O Christ",
+    "author": "Elizabeth Prentiss",
+    "year": 1856,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "More love to Thee, O Christ, more love to Thee!\nHear Thou the prayer I make on bended knee.\nThis is my earnest plea: More love, O Christ, to Thee;\nMore love to Thee, more love to Thee!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Once earthly joy I craved, sought peace and rest;\nNow Thee alone I seek, give what is best.\nThis all my prayer shall be: More love, O Christ, to Thee;\nMore love to Thee, more love to Thee!"
+      },
+      {
+        "label": "Verse 3",
+        "text": "Then shall my latest breath whisper Thy praise;\nThis be the parting cry my heart shall raise;\nThis still its prayer shall be: More love, O Christ, to Thee;\nMore love to Thee, more love to Thee!"
+      }
+    ]
+  },
+  {
+    "id": "away-in-a-manger",
+    "number": 119,
+    "title": "Away in a Manger",
+    "author": "Unknown",
+    "year": 1885,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Away in a manger, no crib for a bed,\nThe little Lord Jesus laid down His sweet head.\nThe stars in the sky looked down where He lay,\nThe little Lord Jesus asleep on the hay."
+      },
+      {
+        "label": "Verse 2",
+        "text": "The cattle are lowing, the baby awakes,\nBut little Lord Jesus no crying He makes.\nI love Thee, Lord Jesus! Look down from the sky,\nAnd stay by my side until morning is nigh."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Be near me, Lord Jesus, I ask Thee to stay\nClose by me forever, and love me I pray.\nBless all the dear children in Thy tender care,\nAnd fit us for heaven, to live with Thee there."
+      }
+    ]
+  },
+  {
+    "id": "o-master-let-me-walk",
+    "number": 120,
+    "title": "O Master, Let Me Walk with Thee",
+    "author": "Washington Gladden",
+    "year": 1879,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "O Master, let me walk with Thee\nIn lowly paths of service free;\nTell me Thy secret; help me bear\nThe strain of toil, the fret of care."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Help me the slow of heart to move\nBy some clear, winning word of love;\nTeach me the wayward feet to stay,\nAnd guide them in the homeward way."
+      },
+      {
+        "label": "Verse 3",
+        "text": "In hope that sends a shining ray\nFar down the future's broadening way,\nIn peace that only Thou canst give,\nWith Thee, O Master, let me live."
+      }
+    ]
+  },
+  {
+    "id": "oh-for-a-closer-walk",
+    "number": 121,
+    "title": "O for a Closer Walk with God",
+    "author": "William Cowper",
+    "year": 1772,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "O for a closer walk with God,\nA calm and heavenly frame,\nA light to shine upon the road\nThat leads me to the Lamb!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Return, O holy Dove, return,\nSweet messenger of rest!\nI hate the sins that made Thee mourn\nAnd drove Thee from my breast."
+      },
+      {
+        "label": "Verse 3",
+        "text": "The dearest idol I have known,\nWhate'er that idol be,\nHelp me to tear it from Thy throne,\nAnd worship only Thee."
+      }
+    ]
+  },
+  {
+    "id": "redeemed",
+    "number": 122,
+    "title": "Redeemed, How I Love to Proclaim It",
+    "author": "Fanny Crosby",
+    "year": 1882,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Redeemed, how I love to proclaim it!\nRedeemed by the blood of the Lamb;\nRedeemed through His infinite mercy,\nHis child and forever I am."
+      },
+      {
+        "label": "Chorus",
+        "text": "Redeemed, redeemed,\nRedeemed by the blood of the Lamb;\nRedeemed, redeemed,\nHis child and forever I am."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Redeemed, and so happy in Jesus,\nNo language my rapture can tell;\nI know that the light of His presence\nWith me doth continually dwell."
+      }
+    ]
+  },
+  {
+    "id": "cleanse-me",
+    "number": 123,
+    "title": "Search Me, O God",
+    "author": "J. Edwin Orr",
+    "year": 1936,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Search me, O God, and know my heart today,\nTry me, O Savior, know my thoughts, I pray;\nSee if there be some wicked way in me;\nCleanse me from every sin, and set me free."
+      },
+      {
+        "label": "Verse 2",
+        "text": "I praise Thee, Lord, for cleansing me from sin;\nFulfill Thy word and make me pure within;\nFill me with fire, where once I burned with shame;\nGrant my desire to magnify Thy name."
+      }
+    ]
+  },
+  {
+    "id": "close-to-thee",
+    "number": 124,
+    "title": "Close to Thee",
+    "author": "Fanny Crosby",
+    "year": 1874,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Thou my everlasting portion,\nMore than friend or life to me,\nAll along my pilgrim journey,\nSavior, let me walk with Thee."
+      },
+      {
+        "label": "Chorus",
+        "text": "Close to Thee, close to Thee,\nClose to Thee, close to Thee;\nAll along my pilgrim journey,\nSavior, let me walk with Thee."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Not for ease or worldly pleasure,\nNor for fame my prayer shall be;\nGladly will I toil and suffer,\nOnly let me walk with Thee."
+      }
+    ]
+  },
+  {
+    "id": "there-shall-be-showers",
+    "number": 125,
+    "title": "There Shall Be Showers of Blessing",
+    "author": "Daniel Whittle",
+    "year": 1883,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "There shall be showers of blessing:\nThis is the promise of love;\nThere shall be seasons refreshing,\nSent from the Savior above."
+      },
+      {
+        "label": "Chorus",
+        "text": "Showers of blessing,\nShowers of blessing we need:\nMercy drops round us are falling,\nBut for the showers we plead."
+      },
+      {
+        "label": "Verse 2",
+        "text": "There shall be showers of blessing—\nPrecious reviving again;\nOver the hills and the valleys,\nSound of abundance of rain."
+      }
+    ]
+  },
+  {
+    "id": "i-will-sing",
+    "number": 126,
+    "title": "I Will Sing of My Redeemer",
+    "author": "Philip Bliss",
+    "year": 1876,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "I will sing of my Redeemer,\nAnd His wondrous love to me;\nOn the cruel cross He suffered,\nFrom the curse to set me free."
+      },
+      {
+        "label": "Chorus",
+        "text": "Sing, oh sing, of my Redeemer,\nWith His blood, He purchased me.\nOn the cross, He sealed my pardon,\nPaid the debt, and made me free."
+      },
+      {
+        "label": "Verse 2",
+        "text": "I will tell the wondrous story,\nHow my lost estate to save,\nIn His boundless love and mercy,\nHe the ransom freely gave."
+      }
+    ]
+  },
+  {
+    "id": "open-my-eyes",
+    "number": 127,
+    "title": "Open My Eyes, That I May See",
+    "author": "Clara Scott",
+    "year": 1895,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Open my eyes, that I may see\nGlimpses of truth Thou hast for me;\nPlace in my hands the wonderful key\nThat shall unclasp and set me free."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Open my ears, that I may hear\nVoices of truth Thou sendest clear;\nAnd while the wave-notes fall on my ear,\nEverything false will disappear."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Open my mouth, and let me bear\nGladly the warm truth everywhere;\nOpen my heart and let me prepare\nLove with Thy children thus to share."
+      }
+    ]
+  },
+  {
+    "id": "all-the-way",
+    "number": 128,
+    "title": "All the Way My Savior Leads Me",
+    "author": "Fanny Crosby",
+    "year": 1875,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "All the way my Savior leads me,\nWhat have I to ask beside?\nCan I doubt His tender mercy,\nWho through life has been my Guide?"
+      },
+      {
+        "label": "Verse 2",
+        "text": "All the way my Savior leads me,\nCheers each winding path I tread,\nGives me grace for every trial,\nFeeds me with the living Bread."
+      },
+      {
+        "label": "Verse 3",
+        "text": "All the way my Savior leads me,\nO the fullness of His love!\nPerfect rest to me is promised\nIn my Father's house above."
+      }
+    ]
+  },
+  {
+    "id": "i-am-resolved",
+    "number": 129,
+    "title": "I Am Resolved",
+    "author": "Palmer Hartsough",
+    "year": 1896,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "I am resolved no longer to linger,\nCharmed by the world's delight,\nThings that are higher, things that are nobler,\nThese have allured my sight."
+      },
+      {
+        "label": "Chorus",
+        "text": "I will hasten to Him, hasten so glad and free;\nJesus, greatest, highest, I will come to Thee."
+      },
+      {
+        "label": "Verse 2",
+        "text": "I am resolved to go to the Savior,\nLeaving my sin and strife;\nHe is the true One, He is the just One,\nHe hath the words of life."
+      }
+    ]
+  },
+  {
+    "id": "my-jesus-i-love",
+    "number": 130,
+    "title": "My Jesus, I Love Thee",
+    "author": "William Featherston",
+    "year": 1864,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "My Jesus, I love Thee, I know Thou art mine;\nFor Thee all the follies of sin I resign.\nMy gracious Redeemer, my Savior art Thou;\nIf ever I loved Thee, my Jesus, 'tis now."
+      },
+      {
+        "label": "Verse 2",
+        "text": "I love Thee because Thou hast first loved me,\nAnd purchased my pardon on Calvary's tree.\nI love Thee for wearing the thorns on Thy brow;\nIf ever I loved Thee, my Jesus, 'tis now."
+      },
+      {
+        "label": "Verse 3",
+        "text": "In mansions of glory and endless delight,\nI'll ever adore Thee in heaven so bright;\nI'll sing with the glittering crown on my brow;\nIf ever I loved Thee, my Jesus, 'tis now."
+      }
+    ]
+  },
+  {
+    "id": "in-the-sweet",
+    "number": 131,
+    "title": "In the Sweet By and By",
+    "author": "Sanford Bennett",
+    "year": 1868,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "There's a land that is fairer than day,\nAnd by faith we can see it afar;\nFor the Father waits over the way\nTo prepare us a dwelling place there."
+      },
+      {
+        "label": "Chorus",
+        "text": "In the sweet by and by,\nWe shall meet on that beautiful shore;\nIn the sweet by and by,\nWe shall meet on that beautiful shore."
+      },
+      {
+        "label": "Verse 2",
+        "text": "We shall sing on that beautiful shore\nThe melodious songs of the blessed;\nAnd our spirits shall sorrow no more,\nNot a sigh for the blessing of rest."
+      }
+    ]
+  },
+  {
+    "id": "dwelling-in-beulah",
+    "number": 132,
+    "title": "Dwelling in Beulah Land",
+    "author": "C. Austin Miles",
+    "year": 1911,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Far away the noise of strife upon my ear is falling,\nThen I know the sins of earth beset on every hand;\nDoubt and fear and things of earth in vain to me are calling,\nNone of these shall move me from Beulah Land."
+      },
+      {
+        "label": "Chorus",
+        "text": "I'm living on the mountain, underneath a cloudless sky,\nI'm drinking at the fountain that never shall run dry;\nO yes! I'm feasting on the manna from a bountiful supply,\nFor I am dwelling in Beulah Land."
+      }
+    ]
+  },
+  {
+    "id": "jesus-is-all",
+    "number": 133,
+    "title": "Jesus Is All the World to Me",
+    "author": "Will Thompson",
+    "year": 1904,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Jesus is all the world to me,\nMy life, my joy, my all;\nHe is my strength from day to day,\nWithout Him I would fall."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Jesus is all the world to me,\nMy Friend in trials sore;\nI go to Him for blessings, and\nHe gives them o'er and o'er."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Jesus is all the world to me,\nAnd true to Him I'll be;\nO how could I this Friend deny,\nWhen He's so true to me?"
+      }
+    ]
+  },
+  {
+    "id": "when-the-roll",
+    "number": 134,
+    "title": "When the Roll Is Called Up Yonder",
+    "author": "James Black",
+    "year": 1893,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "When the trumpet of the Lord shall sound, and time shall be no more,\nAnd the morning breaks, eternal, bright and fair;\nWhen the saved of earth shall gather over on the other shore,\nAnd the roll is called up yonder, I'll be there."
+      },
+      {
+        "label": "Chorus",
+        "text": "When the roll is called up yonder,\nWhen the roll is called up yonder,\nWhen the roll is called up yonder,\nWhen the roll is called up yonder, I'll be there."
+      },
+      {
+        "label": "Verse 2",
+        "text": "On that bright and cloudless morning when the dead in Christ shall rise,\nAnd the glory of His resurrection share;\nWhen His chosen ones shall gather to their home beyond the skies,\nAnd the roll is called up yonder, I'll be there."
+      }
+    ]
+  },
+  {
+    "id": "down-at-the-cross",
+    "number": 135,
+    "title": "Down at the Cross (Glory to His Name)",
+    "author": "Elisha Hoffman",
+    "year": 1878,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Down at the cross where my Savior died,\nDown where for cleansing from sin I cried,\nThere to my heart was the blood applied;\nGlory to His name!"
+      },
+      {
+        "label": "Chorus",
+        "text": "Glory to His name, glory to His name:\nThere to my heart was the blood applied;\nGlory to His name!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "I am so wondrously saved from sin,\nJesus so sweetly abides within;\nThere at the cross where He took me in;\nGlory to His name!"
+      }
+    ]
+  },
+  {
+    "id": "i-know-whom",
+    "number": 136,
+    "title": "I Know Whom I Have Believed",
+    "author": "Daniel Whittle",
+    "year": 1883,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "I know not why God's wondrous grace\nTo me He hath made known,\nNor why, unworthy, Christ in love\nRedeemed me for His own."
+      },
+      {
+        "label": "Chorus",
+        "text": "But I know whom I have believed,\nAnd am persuaded that He is able\nTo keep that which I've committed\nUnto Him against that day."
+      },
+      {
+        "label": "Verse 2",
+        "text": "I know not how this saving faith\nTo me He did impart,\nNor how believing in His Word\nWrought peace within my heart."
+      }
+    ]
+  },
+  {
+    "id": "since-i-have-been-redeemed",
+    "number": 137,
+    "title": "Since I Have Been Redeemed",
+    "author": "Edwin Excell",
+    "year": 1884,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "I have a song I love to sing,\nSince I have been redeemed,\nOf my Redeemer, Savior, King,\nSince I have been redeemed."
+      },
+      {
+        "label": "Chorus",
+        "text": "Since I have been redeemed,\nSince I have been redeemed,\nI will glory in His name;\nSince I have been redeemed,\nI will glory in my Savior's name."
+      },
+      {
+        "label": "Verse 2",
+        "text": "I have a Christ that satisfies,\nSince I have been redeemed,\nTo do His will my highest prize,\nSince I have been redeemed."
+      }
+    ]
+  },
+  {
+    "id": "wonderful-peace",
+    "number": 138,
+    "title": "Wonderful Peace",
+    "author": "W. D. Cornell",
+    "year": 1889,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Far away in the depths of my spirit tonight\nRolls a melody sweeter than psalm;\nIn celestial-like strains it unceasingly falls\nO'er my soul like an infinite calm."
+      },
+      {
+        "label": "Chorus",
+        "text": "Peace, peace, wonderful peace,\nComing down from the Father above!\nSweep over my spirit forever, I pray\nIn fathomless billows of love!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "What a treasure I have in this wonderful peace,\nBuried deep in the heart of my soul,\nSo secure that no power can mine it away,\nWhile the years of eternity roll."
+      }
+    ]
+  },
+  {
+    "id": "o-for-a-heart",
+    "number": 139,
+    "title": "O for a Heart to Praise My God",
+    "author": "Charles Wesley",
+    "year": 1742,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "O for a heart to praise my God,\nA heart from sin set free,\nA heart that always feels Thy blood\nSo freely shed for me."
+      },
+      {
+        "label": "Verse 2",
+        "text": "A heart resigned, submissive, meek,\nMy great Redeemer's throne,\nWhere only Christ is heard to speak,\nWhere Jesus reigns alone."
+      },
+      {
+        "label": "Verse 3",
+        "text": "A heart in every thought renewed\nAnd full of love divine,\nPerfect and right and pure and good,\nA copy, Lord, of Thine."
+      }
+    ]
+  },
+  {
+    "id": "power-in-prayer",
+    "number": 140,
+    "title": "Sweet Hour of Prayer",
+    "author": "William Walford",
+    "year": 1845,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Sweet hour of prayer! sweet hour of prayer!\nThat calls me from a world of care,\nAnd bids me at my Father's throne\nMake all my wants and wishes known."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Sweet hour of prayer! sweet hour of prayer!\nThe joys I feel, the bliss I share\nOf those whose anxious spirits burn\nWith strong desires for thy return!"
+      }
+    ]
+  },
+  {
+    "id": "christ-receiveth",
+    "number": 141,
+    "title": "Christ Receiveth Sinful Men",
+    "author": "Erdmann Neumeister",
+    "year": 1718,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Sinners Jesus will receive;\nSound this word of grace to all\nWho the heavenly pathway leave,\nAll who linger, all who fall."
+      },
+      {
+        "label": "Chorus",
+        "text": "Sing it o'er and o'er again;\nChrist receiveth sinful men;\nMake the message clear and plain:\nChrist receiveth sinful men."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Come, and He will give you rest;\nTrust Him, for His word is plain;\nHe will take the sinfulest;\nChrist receiveth sinful men."
+      }
+    ]
+  },
+  {
+    "id": "i-love-thy-kingdom",
+    "number": 142,
+    "title": "I Love Thy Kingdom, Lord",
+    "author": "Timothy Dwight",
+    "year": 1800,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "I love Thy kingdom, Lord,\nThe house of Thine abode,\nThe Church our blest Redeemer saved\nWith His own precious blood."
+      },
+      {
+        "label": "Verse 2",
+        "text": "I love Thy Church, O God!\nHer walls before Thee stand\nDear as the apple of Thine eye,\nAnd graven on Thy hand."
+      },
+      {
+        "label": "Verse 3",
+        "text": "For her my tears shall fall;\nFor her my prayers ascend;\nTo her my cares and toils be given,\nTill toils and cares shall end."
+      }
+    ]
+  },
+  {
+    "id": "christ-arose",
+    "number": 143,
+    "title": "Christ Arose (Low in the Grave He Lay)",
+    "author": "Robert Lowry",
+    "year": 1874,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Low in the grave He lay, Jesus my Savior,\nWaiting the coming day, Jesus my Lord!"
+      },
+      {
+        "label": "Chorus",
+        "text": "Up from the grave He arose,\nWith a mighty triumph o'er His foes;\nHe arose a Victor from the dark domain,\nAnd He lives forever, with His saints to reign.\nHe arose! He arose! Hallelujah! Christ arose!"
+      },
+      {
+        "label": "Verse 2",
+        "text": "Vainly they watch His bed, Jesus my Savior;\nVainly they seal the dead, Jesus my Lord!"
+      }
+    ]
+  },
+  {
+    "id": "living-for-jesus",
+    "number": 144,
+    "title": "Living for Jesus",
+    "author": "Thomas Chisholm",
+    "year": 1917,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Living for Jesus a life that is true,\nStriving to please Him in all that I do;\nYielding allegiance, glad-hearted and free,\nThis is the pathway of blessing for me."
+      },
+      {
+        "label": "Chorus",
+        "text": "O Jesus, Lord and Savior, I give myself to Thee,\nFor Thou, in Thy atonement, didst give Thyself for me;\nI own no other Master, my heart shall be Thy throne;\nMy life I give, henceforth to live, O Christ, for Thee alone."
+      }
+    ]
+  },
+  {
+    "id": "once-for-all",
+    "number": 145,
+    "title": "Once for All",
+    "author": "Philip Bliss",
+    "year": 1873,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Free from the law, O happy condition,\nJesus hath bled, and there is remission;\nCursed by the law and bruised by the fall,\nGrace hath redeemed us once for all."
+      },
+      {
+        "label": "Chorus",
+        "text": "Once for all, O sinner, receive it;\nOnce for all, O brother, believe it;\nCling to the cross, the burden will fall,\nChrist hath redeemed us once for all."
+      }
+    ]
+  },
+  {
+    "id": "the-banner-of-the-cross",
+    "number": 146,
+    "title": "The Banner of the Cross",
+    "author": "Daniel Whittle",
+    "year": 1887,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "There's a royal banner given for display\nTo the soldiers of the King;\nAs an ensign fair we lift it up today,\nWhile as ransomed ones we sing."
+      },
+      {
+        "label": "Chorus",
+        "text": "Marching on, marching on,\nFor Christ count everything but loss!\nAnd to crown Him King, we'll toil and sing\nBeneath the banner of the cross!"
+      }
+    ]
+  },
+  {
+    "id": "a-shelter-in-the-time",
+    "number": 147,
+    "title": "A Shelter in the Time of Storm",
+    "author": "Vernon Charlesworth",
+    "year": 1880,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "The Lord's our Rock, in Him we hide,\nA shelter in the time of storm;\nSecure whatever ill betide,\nA shelter in the time of storm."
+      },
+      {
+        "label": "Chorus",
+        "text": "Oh, Jesus is a Rock in a weary land,\nA weary land, a weary land;\nOh, Jesus is a Rock in a weary land,\nA shelter in the time of storm."
+      },
+      {
+        "label": "Verse 2",
+        "text": "A shade by day, defense by night,\nA shelter in the time of storm;\nNo fears alarm, no foes affright,\nA shelter in the time of storm."
+      }
+    ]
+  },
+  {
+    "id": "walking-with-god",
+    "number": 148,
+    "title": "Where He Leads Me",
+    "author": "Ernest Blandy",
+    "year": 1890,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "I can hear my Savior calling,\nI can hear my Savior calling,\nI can hear my Savior calling,\n'Take thy cross and follow, follow Me.'"
+      },
+      {
+        "label": "Chorus",
+        "text": "Where He leads me I will follow,\nWhere He leads me I will follow,\nWhere He leads me I will follow;\nI'll go with Him, with Him, all the way."
+      },
+      {
+        "label": "Verse 2",
+        "text": "I'll go with Him through the garden,\nI'll go with Him through the garden,\nI'll go with Him through the garden,\nI'll go with Him, with Him all the way."
+      }
+    ]
+  },
+  {
+    "id": "he-keeps-me-singing",
+    "number": 149,
+    "title": "He Keeps Me Singing",
+    "author": "Luther Bridgers",
+    "year": 1910,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "There's within my heart a melody\nJesus whispers sweet and low,\nFear not, I am with thee, peace, be still,\nIn all of life's ebb and flow."
+      },
+      {
+        "label": "Chorus",
+        "text": "Jesus, Jesus, Jesus,\nSweetest name I know,\nFills my every longing,\nKeeps me singing as I go."
+      },
+      {
+        "label": "Verse 2",
+        "text": "All my life was wrecked by sin and strife,\nDiscord filled my heart with pain;\nJesus swept across the broken strings,\nStirred the slumbering chords again."
+      }
+    ]
+  },
+  {
+    "id": "come-ye-sinners",
+    "number": 150,
+    "title": "Come, Ye Sinners, Poor and Needy",
+    "author": "Joseph Hart",
+    "year": 1759,
+    "verses": [
+      {
+        "label": "Verse 1",
+        "text": "Come, ye sinners, poor and needy,\nWeak and wounded, sick and sore;\nJesus ready stands to save you,\nFull of pity, love and power."
+      },
+      {
+        "label": "Verse 2",
+        "text": "Come, ye thirsty, come, and welcome,\nGod's free bounty glorify;\nTrue belief and true repentance,\nEvery grace that brings you nigh."
+      },
+      {
+        "label": "Verse 3",
+        "text": "Let not conscience make you linger,\nNot of fitness fondly dream;\nAll the fitness He requireth\nIs to feel your need of Him."
+      }
+    ]
+  }
+]
