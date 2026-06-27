@@ -7,10 +7,14 @@ A beautiful, offline Christian hymn lyrics app built with React Native & Expo. C
 ## ✨ Features
 
 - 🎵 **150 public domain hymns** with full lyrics (verses & choruses)
+- 🔤 **A-Z Alphabet Grid & Number Index** — quickly browse by starting letter or hymn number
 - 🔍 **Search** by title, author, or first line
+- 🔖 **Recently Viewed** — quick access to the last 8 hymns you opened
 - ❤️ **Favorites** — bookmark hymns you love
-- 🌙 **Dark mode** for comfortable reading
-- 🔤 **Adjustable font size** for accessibility
+- 📤 **Share Hymns** — easily share lyrics via WhatsApp, SMS, etc.
+- 📖 **Copy Verse** — long-press any verse to copy it to your clipboard
+- 🌙 **Dark mode** & 🔤 **Adjustable font size** for comfortable reading
+- ✝️ **Subtle Cross Background** — a beautiful, translucent cross overlay on all screens
 - 📴 **Fully offline** — no internet needed after install
 
 ---
