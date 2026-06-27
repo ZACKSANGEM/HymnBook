@@ -5,6 +5,7 @@ import { useSettings } from '../context/SettingsContext';
 import { useFavorites } from '../context/FavoritesContext';
 import { getHymnsByIds } from '../data/hymnUtils';
 import HymnListItem from '../components/HymnListItem';
+import CrossBackground from '../components/CrossBackground';
 
 export default function FavoritesScreen({ navigation }) {
   const { colors } = useSettings();
@@ -14,6 +15,7 @@ export default function FavoritesScreen({ navigation }) {
 
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: colors.bg }]} edges={['top']}>
+      <CrossBackground />
       <View style={[styles.header, { backgroundColor: colors.bg }]}>
         <Text style={[styles.title, { color: colors.text }]}>Favorites</Text>
         <Text style={[styles.subtitle, { color: colors.secondary }]}>

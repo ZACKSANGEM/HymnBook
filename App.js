@@ -8,6 +8,7 @@ import { Ionicons } from '@expo/vector-icons';
 
 import { SettingsProvider, useSettings } from './src/context/SettingsContext';
 import { FavoritesProvider } from './src/context/FavoritesContext';
+import { RecentProvider } from './src/context/RecentContext';
 
 import HomeScreen from './src/screens/HomeScreen';
 import HymnDetailScreen from './src/screens/HymnDetailScreen';
@@ -117,7 +118,9 @@ export default function App() {
     <SafeAreaProvider>
       <SettingsProvider>
         <FavoritesProvider>
-          <AppContent />
+          <RecentProvider>
+            <AppContent />
+          </RecentProvider>
         </FavoritesProvider>
       </SettingsProvider>
     </SafeAreaProvider>

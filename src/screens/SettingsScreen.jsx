@@ -3,6 +3,7 @@ import { ScrollView, View, Text, TouchableOpacity, Switch, StyleSheet, Linking }
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { useSettings, FONT_SIZES } from '../context/SettingsContext';
+import CrossBackground from '../components/CrossBackground';
 
 const FONT_OPTIONS = [
   { key: 'small', label: 'Small' },
@@ -19,6 +20,7 @@ export default function SettingsScreen() {
 
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: colors.bg }]} edges={['top']}>
+      <CrossBackground />
       <ScrollView contentContainerStyle={styles.scroll}>
         <Text style={[styles.pageTitle, { color: colors.text }]}>Settings</Text>
 
