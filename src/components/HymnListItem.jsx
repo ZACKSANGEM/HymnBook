@@ -4,7 +4,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { useSettings } from '../context/SettingsContext';
 import { useFavorites } from '../context/FavoritesContext';
 
-export default function HymnListItem({ hymn, onPress }) {
+export default function HymnListItem({ hymn, onPress, titleOverride }) {
   const { colors } = useSettings();
   const { isFavorite } = useFavorites();
   const fav = isFavorite(hymn.id);
@@ -19,7 +19,7 @@ export default function HymnListItem({ hymn, onPress }) {
         <Text style={[styles.number, { color: colors.accent }]}>#{hymn.number}</Text>
       </View>
       <View style={styles.middle}>
-        <Text style={[styles.title, { color: colors.text }]} numberOfLines={1}>{hymn.title}</Text>
+        <Text style={[styles.title, { color: colors.text }]} numberOfLines={1}>{titleOverride || hymn.title}</Text>
         <Text style={[styles.author, { color: colors.secondary }]} numberOfLines={1}>{hymn.author}</Text>
       </View>
       {fav && <Ionicons name="heart" size={18} color={colors.accent} style={styles.heart} />}
