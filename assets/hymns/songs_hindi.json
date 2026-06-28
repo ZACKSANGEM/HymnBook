@@ -1,0 +1,205 @@
+[
+  {
+    "id": "hi-yeshu-tera-naam",
+    "number": 1,
+    "title": "यीशु तेरा नाम",
+    "title_en": "Yeshu Tera Naam",
+    "author": "पारंपरिक भजन",
+    "year": null,
+    "language": "Hindi",
+    "verses": [
+      {
+        "label": "पद 1",
+        "text": "यीशु तेरा नाम सबसे ऊँचा है\nतेरा नाम सबसे ऊँचा है\nहर एक नाम से ऊपर है\nयीशु तेरा नाम सबसे ऊँचा है",
+        "text_en": "Yeshu tera naam sabse ooncha hai\nTera naam sabse ooncha hai\nHar ek naam se oopar hai\nYeshu tera naam sabse ooncha hai"
+      },
+      {
+        "label": "पद 2",
+        "text": "यीशु तेरी स्तुति गाते हैं\nतेरा नाम हम बुलाते हैं\nतू ही हमारा उद्धारकर्ता है\nयीशु तेरा नाम सबसे ऊँचा है",
+        "text_en": "Yeshu teri stuti gaate hain\nTera naam hum bulaate hain\nTu hi hamara uddhaarkarta hai\nYeshu tera naam sabse ooncha hai"
+      },
+      {
+        "label": "पद 3",
+        "text": "स्वर्ग और पृथ्वी पर\nतेरा नाम महान है\nहर घुटना तेरे आगे झुकेगा\nयीशु तेरा नाम सबसे ऊँचा है",
+        "text_en": "Swarg aur prithvi par\nTera naam mahaan hai\nHar ghutna tere aage jhukega\nYeshu tera naam sabse ooncha hai"
+      }
+    ]
+  },
+  {
+    "id": "hi-prabhu-yeshu",
+    "number": 2,
+    "title": "प्रभु यीशु तेरी स्तुति",
+    "title_en": "Prabhu Yeshu Teri Stuti",
+    "author": "पारंपरिक भजन",
+    "year": null,
+    "language": "Hindi",
+    "verses": [
+      {
+        "label": "पद 1",
+        "text": "प्रभु यीशु तेरी स्तुति हम करते हैं\nतेरा धन्यवाद हम करते हैं\nतूने हमें बचाया है\nपापों से छुड़ाया है",
+        "text_en": "Prabhu Yeshu teri stuti hum karte hain\nTera dhanyavaad hum karte hain\nToone humein bachaaya hai\nPaapon se chhudaaya hai"
+      },
+      {
+        "label": "पद 2",
+        "text": "कलवरी की क्रूस पर तूने\nअपना प्राण दिया\nहमारे पापों के लिए\nअपना लहू बहाया",
+        "text_en": "Kalvari ki kroos par toone\nApna praan diya\nHamaare paapon ke liye\nApna lahoo bahaaya"
+      },
+      {
+        "label": "पद 3",
+        "text": "तीसरे दिन तू जी उठा\nमृत्यु को तूने हराया\nहमें अनन्त जीवन दिया\nहल्लेलूयाह हल्लेलूयाह",
+        "text_en": "Teesre din tu jee utha\nMrityu ko toone haraaya\nHumein anant jeevan diya\nHallelujah Hallelujah"
+      }
+    ]
+  },
+  {
+    "id": "hi-aashcharya-anugrah",
+    "number": 3,
+    "title": "आश्चर्य अनुग्रह",
+    "title_en": "Aashcharya Anugrah",
+    "author": "जॉन न्यूटन (अनुवाद)",
+    "year": 1779,
+    "language": "Hindi",
+    "verses": [
+      {
+        "label": "पद 1",
+        "text": "आश्चर्य अनुग्रह कितना मधुर\nजिसने मुझ पापी को बचाया\nमैं खोया हुआ था पर अब मिला\nअंधा था पर अब देखता",
+        "text_en": "Aashcharya anugrah kitna madhur\nJisne mujh paapi ko bachaaya\nMain khoya hua tha par ab mila\nAndha tha par ab dekhta"
+      },
+      {
+        "label": "पद 2",
+        "text": "अनुग्रह ने मेरे हृदय को\nभय करना सिखाया\nऔर अनुग्रह ने ही मेरे भय को\nदूर किया जब मैंने विश्वास किया",
+        "text_en": "Anugrah ne mere hriday ko\nBhay karna sikhaya\nAur anugrah ne hi mere bhay ko\nDoor kiya jab maine vishwas kiya"
+      },
+      {
+        "label": "पद 3",
+        "text": "बहुत से खतरों कष्टों और\nफंदों से मैं निकला हूँ\nअनुग्रह ने मुझे यहाँ तक पहुँचाया\nऔर अनुग्रह मुझे घर ले जाएगा",
+        "text_en": "Bahut se khatron kashton aur\nFandon se main nikla hoon\nAnugrah ne mujhe yahan tak pahunchaaya\nAur anugrah mujhe ghar le jaayega"
+      }
+    ]
+  },
+  {
+    "id": "hi-pavitra-pavitra",
+    "number": 4,
+    "title": "पवित्र पवित्र पवित्र",
+    "title_en": "Pavitra Pavitra Pavitra",
+    "author": "रेजिनल्ड हेबर (अनुवाद)",
+    "year": 1826,
+    "language": "Hindi",
+    "verses": [
+      {
+        "label": "पद 1",
+        "text": "पवित्र पवित्र पवित्र\nसर्वशक्तिमान प्रभु परमेश्वर\nसुबह हमारा गीत तेरे लिए उठेगा\nपवित्र पवित्र पवित्र दयालु और शक्तिमान",
+        "text_en": "Pavitra pavitra pavitra\nSarvashaktimaan prabhu parmeshwar\nSubah hamara geet tere liye uthega\nPavitra pavitra pavitra dayalu aur shaktimaan"
+      },
+      {
+        "label": "पद 2",
+        "text": "पवित्र पवित्र पवित्र\nसब संत तेरी आराधना करते हैं\nअपने सोने के मुकुट उतारकर\nकाँच के समुद्र के चारों ओर",
+        "text_en": "Pavitra pavitra pavitra\nSab sant teri aaraadhana karte hain\nApne sone ke mukut utaarkar\nKaanch ke samudra ke chaaron or"
+      },
+      {
+        "label": "पद 3",
+        "text": "पवित्र पवित्र पवित्र\nसर्वशक्तिमान प्रभु परमेश्वर\nतेरे सब काम पृथ्वी आकाश और समुद्र में\nतेरे नाम की स्तुति करेंगे",
+        "text_en": "Pavitra pavitra pavitra\nSarvashaktimaan prabhu parmeshwar\nTere sab kaam prithvi aakash aur samudra mein\nTere naam ki stuti karenge"
+      }
+    ]
+  },
+  {
+    "id": "hi-mere-dil-mein",
+    "number": 5,
+    "title": "मेरे दिल में तू बस जा",
+    "title_en": "Mere Dil Mein Tu Bas Jaa",
+    "author": "पारंपरिक भजन",
+    "year": null,
+    "language": "Hindi",
+    "verses": [
+      {
+        "label": "पद 1",
+        "text": "मेरे दिल में तू बस जा प्रभु\nमेरे जीवन में तू आ जा प्रभु\nतेरे बिना मेरा कोई नहीं\nतू ही मेरा सब कुछ है",
+        "text_en": "Mere dil mein tu bas jaa prabhu\nMere jeevan mein tu aa jaa prabhu\nTere bina mera koi nahi\nTu hi mera sab kuch hai"
+      },
+      {
+        "label": "पद 2",
+        "text": "तेरी शांति मुझे दे दे प्रभु\nतेरा आनंद मुझे भर दे प्रभु\nतेरे प्रेम में मुझे डुबा दे\nतेरी आत्मा से मुझे भर दे",
+        "text_en": "Teri shanti mujhe de de prabhu\nTera anand mujhe bhar de prabhu\nTere prem mein mujhe dubaa de\nTeri aatma se mujhe bhar de"
+      },
+      {
+        "label": "पद 3",
+        "text": "मैं तेरा हूँ तू मेरा है\nयह रिश्ता सदा के लिए है\nजीवन भर तेरे साथ चलूँगा\nतेरे नाम की महिमा करूँगा",
+        "text_en": "Main tera hoon tu mera hai\nYah rishta sada ke liye hai\nJeevan bhar tere saath chaloonga\nTere naam ki mahima karoonga"
+      }
+    ]
+  },
+  {
+    "id": "hi-khushi-khushi",
+    "number": 6,
+    "title": "खुशी खुशी मनाओ",
+    "title_en": "Khushi Khushi Manao",
+    "author": "पारंपरिक भजन",
+    "year": null,
+    "language": "Hindi",
+    "verses": [
+      {
+        "label": "पद 1",
+        "text": "खुशी खुशी मनाओ आज का दिन\nप्रभु यीशु जी उठे हैं\nमौत को हराकर कब्र को तोड़कर\nविजयी होकर जी उठे हैं",
+        "text_en": "Khushi khushi manao aaj ka din\nPrabhu Yeshu jee uthe hain\nMaut ko haraakar kabra ko todkar\nVijayee hokar jee uthe hain"
+      },
+      {
+        "label": "पद 2",
+        "text": "हल्लेलूयाह हल्लेलूयाह\nजय हो प्रभु यीशु की\nस्वर्ग और पृथ्वी पर\nतेरी जय जयकार हो",
+        "text_en": "Hallelujah Hallelujah\nJai ho Prabhu Yeshu ki\nSwarg aur prithvi par\nTeri jai jaikaar ho"
+      }
+    ]
+  },
+  {
+    "id": "hi-parameeshwar-ki-krupa",
+    "number": 7,
+    "title": "परमेश्वर की कृपा",
+    "title_en": "Parmeshwar Ki Krupa",
+    "author": "पारंपरिक भजन",
+    "year": null,
+    "language": "Hindi",
+    "verses": [
+      {
+        "label": "पद 1",
+        "text": "परमेश्वर की कृपा अनन्त है\nउसका प्रेम अपार है\nउसने अपना बेटा भेजा\nसंसार को बचाने के लिए",
+        "text_en": "Parmeshwar ki krupa anant hai\nUska prem apaar hai\nUsne apna beta bheja\nSansar ko bachaane ke liye"
+      },
+      {
+        "label": "पद 2",
+        "text": "जो कोई उस पर विश्वास करे\nवह नाश न होगा\nपर अनन्त जीवन पाएगा\nयह परमेश्वर का वायदा है",
+        "text_en": "Jo koi us par vishwas kare\nWah naash na hoga\nPar anant jeevan paayega\nYah parmeshwar ka vaayda hai"
+      },
+      {
+        "label": "पद 3",
+        "text": "आओ उसके पास आओ\nवह तुम्हें विश्राम देगा\nअपना बोझ उस पर डालो\nवह तुम्हारी चिंता करता है",
+        "text_en": "Aao uske paas aao\nWah tumhein vishraam dega\nApna bojh us par daalo\nWah tumhari chinta karta hai"
+      }
+    ]
+  },
+  {
+    "id": "hi-yehova-mera",
+    "number": 8,
+    "title": "यहोवा मेरा चरवाहा",
+    "title_en": "Yehova Mera Charvaha",
+    "author": "भजन 23 (अनुवाद)",
+    "year": null,
+    "language": "Hindi",
+    "verses": [
+      {
+        "label": "पद 1",
+        "text": "यहोवा मेरा चरवाहा है\nमुझे किसी बात की घटी न होगी\nवह मुझे हरी भरी चराइयों में बिठाता है\nवह मुझे सुखदायी जल के झरनों के पास ले जाता है",
+        "text_en": "Yehova mera charvaha hai\nMujhe kisi baat ki ghati na hogi\nWah mujhe hari bhari charaiyon mein bithaata hai\nWah mujhe sukhdaayi jal ke jharnon ke paas le jaata hai"
+      },
+      {
+        "label": "पद 2",
+        "text": "वह मेरे प्राण में बल देता है\nधार्मिकता के मार्गों में मेरी अगुवाई करता है\nचाहे मैं मृत्यु की छाया की घाटी में चलूँ\nकिसी अनिष्ट से न डरूँगा",
+        "text_en": "Wah mere praan mein bal deta hai\nDhaarmikta ke maargon mein meri aguwaai karta hai\nChaahe main mrityu ki chhaaya ki ghaati mein chaloon\nKisi anishta se na daroonga"
+      },
+      {
+        "label": "पद 3",
+        "text": "क्योंकि तू मेरे साथ है\nतेरी लाठी और तेरी छड़ी\nमुझे शांति देती है\nनिश्चय भलाई और करुणा मेरे साथ रहेगी",
+        "text_en": "Kyonki tu mere saath hai\nTeri laathi aur teri chhadi\nMujhe shanti deti hai\nNishchay bhalaai aur karuna mere saath rahegi"
+      }
+    ]
+  }
+]

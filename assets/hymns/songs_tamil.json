@@ -1,0 +1,190 @@
+[
+  {
+    "id": "ta-ummai-allaamal",
+    "number": 1,
+    "title": "உம்மை அல்லாமல்",
+    "title_en": "Ummai Allaamal",
+    "author": "பாரம்பரிய பாடல்",
+    "year": null,
+    "language": "Tamil",
+    "verses": [
+      {
+        "label": "சரணம் 1",
+        "text": "உம்மை அல்லாமல் எனக்கு யாருண்டு\nஇந்த பூமியிலே\nஉம்மை அல்லாமல் எனக்கு யாருண்டு\nஇந்த வாழ்க்கையிலே",
+        "text_en": "Ummai allaamal enakku yaarundu\nIntha boomiyile\nUmmai allaamal enakku yaarundu\nIntha vaazhkkaiyile"
+      },
+      {
+        "label": "சரணம் 2",
+        "text": "என் துன்பத்திலே நீர் துணை நிற்பீர்\nஎன் கண்ணீரை துடைப்பீர்\nஎன் பாரங்களை சுமந்திடுவீர்\nஎன் ஆறுதலே நீரே",
+        "text_en": "En thunbathile neer thunai nirpeer\nEn kanneerai thudaippeer\nEn baarangalai sumanthiduveer\nEn aaruthale neere"
+      },
+      {
+        "label": "சரணம் 3",
+        "text": "உம் அன்பு என்றும் நிலைத்திருக்கும்\nஉம் கிருபை போதும் எனக்கு\nஉம் சமூகமே என் மகிழ்ச்சி\nநன்றி சொல்வேன் என்றும்",
+        "text_en": "Um anbu endrum nilaithirukkum\nUm kirubai pothum enakku\nUm samugame en magizhchi\nNandri solvean endrum"
+      }
+    ]
+  },
+  {
+    "id": "ta-kartharai-pugazhvom",
+    "number": 2,
+    "title": "கர்த்தரை புகழ்வோம்",
+    "title_en": "Kartharai Pugazhvom",
+    "author": "பாரம்பரிய பாடல்",
+    "year": null,
+    "language": "Tamil",
+    "verses": [
+      {
+        "label": "சரணம் 1",
+        "text": "கர்த்தரை புகழ்வோம் வாருங்கள்\nஅவர் நாமத்தை உயர்த்துவோம்\nஅவர் கிருபை என்றும் உள்ளது\nஅவர் உண்மை தலைமுறை தலைமுறையாக",
+        "text_en": "Kartharai pugazhvom vaarungal\nAvar naamathai uyarthuvom\nAvar kirubai endrum ullathu\nAvar unmai thalaimurai thalaimuraiyaaga"
+      },
+      {
+        "label": "சரணம் 2",
+        "text": "அல்லேலூயா அல்லேலூயா\nமகிமை கனம் துதி\nயுகயுகமாய் அவருக்கே\nமகிமை உண்டாவதாக",
+        "text_en": "Hallelujah Hallelujah\nMagimai ganam thuthi\nYugayugamaai avarukke\nMagimai undaavathaaga"
+      }
+    ]
+  },
+  {
+    "id": "ta-adbhutha-kirubai",
+    "number": 3,
+    "title": "அற்புத கிருபை",
+    "title_en": "Adbhutha Kirubai",
+    "author": "ஜான் நியூட்டன் (மொழிபெயர்ப்பு)",
+    "year": 1779,
+    "language": "Tamil",
+    "verses": [
+      {
+        "label": "சரணம் 1",
+        "text": "அற்புத கிருபை இனிமையான ஓசை\nஎன்னைப் போன்ற பாவியை மீட்டது\nநான் காணாமல் போனேன் இப்போது கண்டுபிடிக்கப்பட்டேன்\nகுருடனாய் இருந்தேன் இப்போது காண்கிறேன்",
+        "text_en": "Adbhutha kirubai inimaiyaana osai\nEnnai pondra paaviyai meettathu\nNaan kaanaamal ponean ippothu kandupudikkappattean\nKurudanaai irunthean ippothu kaangirean"
+      },
+      {
+        "label": "சரணம் 2",
+        "text": "கிருபையே என் இருதயத்திற்கு\nபயப்பட கற்றுக்கொடுத்தது\nகிருபையே என் பயங்களை நீக்கியது\nநான் விசுவாசித்த நேரத்தில்",
+        "text_en": "Kirubaiye en irudhayathirku\nBayappada katrukkoduthathu\nKirubaiye en bayangalai neekiyathu\nNaan visuvasitha nerathil"
+      },
+      {
+        "label": "சரணம் 3",
+        "text": "பல ஆபத்துகள் உழைப்புகள் கண்ணிகள் வழியாக\nநான் ஏற்கெனவே வந்துவிட்டேன்\nகிருபை என்னை இங்கு பத்திரமாக கொண்டுவந்தது\nகிருபை என்னை வீட்டிற்கு கொண்டுசெல்லும்",
+        "text_en": "Pala aabathugal uzhaippugal kannigal vazhiyaaga\nNaan earkkenave vanthuvittean\nKirubai ennai ingu pathiramaaga konduvanthathu\nKirubai ennai veettirku konduchellum"
+      }
+    ]
+  },
+  {
+    "id": "ta-yesu-ennai",
+    "number": 4,
+    "title": "இயேசு என்னை நேசிக்கிறார்",
+    "title_en": "Yesu Ennai Nesikkiraar",
+    "author": "பாரம்பரிய பாடல்",
+    "year": null,
+    "language": "Tamil",
+    "verses": [
+      {
+        "label": "சரணம் 1",
+        "text": "இயேசு என்னை நேசிக்கிறார்\nவேதம் அதை சொல்கிறது\nசிறியவர்கள் அவருக்கு சொந்தம்\nஅவர்கள் பலவீனம் அவர் பலம்",
+        "text_en": "Yesu ennai nesikkiraar\nVedam adhai solgirathu\nSiriyavargal avarukku sontham\nAvargal balaveenam avar balam"
+      },
+      {
+        "label": "சரணம் 2",
+        "text": "ஆம் இயேசு என்னை நேசிக்கிறார்\nஆம் இயேசு என்னை நேசிக்கிறார்\nஆம் இயேசு என்னை நேசிக்கிறார்\nவேதம் அதை சொல்கிறது",
+        "text_en": "Aam Yesu ennai nesikkiraar\nAam Yesu ennai nesikkiraar\nAam Yesu ennai nesikkiraar\nVedam adhai solgirathu"
+      }
+    ]
+  },
+  {
+    "id": "ta-parisbutthar",
+    "number": 5,
+    "title": "பரிசுத்தர் பரிசுத்தர்",
+    "title_en": "Parisuthar Parisuthar",
+    "author": "ரெஜினால்ட் ஹெபர் (மொழிபெயர்ப்பு)",
+    "year": 1826,
+    "language": "Tamil",
+    "verses": [
+      {
+        "label": "சரணம் 1",
+        "text": "பரிசுத்தர் பரிசுத்தர் பரிசுத்தர்\nசர்வவல்ல கர்த்தாவே\nஅதிகாலையில் எங்கள் பாடல்\nஉமக்கு எழும்பும்",
+        "text_en": "Parisuthar parisuthar parisuthar\nSarvavalla karthaave\nAdhigaalaiyil engal paadal\nUmakku ezhumbum"
+      },
+      {
+        "label": "சரணம் 2",
+        "text": "பரிசுத்தர் பரிசுத்தர் பரிசுத்தர்\nகருணையும் வல்லமையும் உள்ளவரே\nமூன்று நபர்களில் ஆசீர்வதிக்கப்பட்ட\nதிரித்துவமே",
+        "text_en": "Parisuthar parisuthar parisuthar\nKarunaiyum vallamaiyum ullavare\nMoondru nabargalil aaseervadhikkappatta\nThirithuvame"
+      }
+    ]
+  },
+  {
+    "id": "ta-en-aathuma",
+    "number": 6,
+    "title": "என் ஆத்துமாவே கர்த்தரை",
+    "title_en": "En Aathumaave Kartharai",
+    "author": "பாரம்பரிய பாடல்",
+    "year": null,
+    "language": "Tamil",
+    "verses": [
+      {
+        "label": "சரணம் 1",
+        "text": "என் ஆத்துமாவே கர்த்தரை துதி\nஅவர் செய்த நன்மைகளை மறவாதே\nஅவர் உன் பாவங்களை மன்னிக்கிறார்\nஅவர் உன் நோய்களை குணமாக்குகிறார்",
+        "text_en": "En aathumaave kartharai thuthi\nAvar seitha nanmaigalai maravaathe\nAvar un paavangalai mannikkiraar\nAvar un noigalai gunamaakkugiraar"
+      },
+      {
+        "label": "சரணம் 2",
+        "text": "கர்த்தர் இரக்கமும் கிருபையும் உள்ளவர்\nநீடிய சாந்தமும் மிகுந்த தயவும் உள்ளவர்\nநமது பாவங்களுக்கு தக்கதாக\nஅவர் நமக்கு செய்யவில்லை",
+        "text_en": "Karthar irakkamum kirubaiyum ullavar\nNeediya saanthamum miguntha dhayavum ullavar\nNamathu paavangalukku thakkathaaga\nAvar namakku seyyavillai"
+      },
+      {
+        "label": "சரணம் 3",
+        "text": "வானம் பூமிக்கு மேலாக எவ்வளவு உயரமோ\nஅவர் கிருபையும் அவ்வளவு பெரியது\nகிழக்கு மேற்குக்கு எவ்வளவு தூரமோ\nநமது பாவங்களையும் அவ்வளவு தூரமாக்கினார்",
+        "text_en": "Vaanam boomikku melaaga evvalavu uyaramo\nAvar kirubaiyum avvalavu periyathu\nKizhakku merkukku evvalavu thooramo\nNamathu paavangalaiyum avvalavu thooramaakkinaar"
+      }
+    ]
+  },
+  {
+    "id": "ta-kalvari-siluvayil",
+    "number": 7,
+    "title": "கல்வாரி சிலுவையில்",
+    "title_en": "Kalvari Siluvaiyil",
+    "author": "பாரம்பரிய பாடல்",
+    "year": null,
+    "language": "Tamil",
+    "verses": [
+      {
+        "label": "சரணம் 1",
+        "text": "கல்வாரி சிலுவையில் என் இயேசு\nதன் உயிரை தந்தார்\nஎன் பாவங்களுக்காக\nதன் இரத்தத்தை சிந்தினார்",
+        "text_en": "Kalvari siluvaiyil en Yesu\nThan uyirai thanthaar\nEn paavangalukkaaga\nThan irathathai sinthinaar"
+      },
+      {
+        "label": "சரணம் 2",
+        "text": "முள் கிரீடம் தரித்தார்\nவேதனைகளை சகித்தார்\nஎன்னை மீட்பதற்காக\nசிலுவை மரணத்தை ஏற்றார்",
+        "text_en": "Mul kireedam tharithaar\nVedhanaigalai sagithaar\nEnnai meetpatharkaaga\nSiluvai maranathai eatraar"
+      },
+      {
+        "label": "சரணம் 3",
+        "text": "மூன்றாம் நாள் உயிர்த்தெழுந்தார்\nமரணத்தை வென்றார்\nநித்திய ஜீவனை எனக்கு\nஇலவசமாக அருளினார்",
+        "text_en": "Moondraam naal uyirthezhunthaar\nMaranathai vendraar\nNithiya jeevanai enakku\nIlavasamaaga arulinaar"
+      }
+    ]
+  },
+  {
+    "id": "ta-nanri-solven",
+    "number": 8,
+    "title": "நன்றி சொல்வேன் நன்றி சொல்வேன்",
+    "title_en": "Nandri Solvean Nandri Solvean",
+    "author": "பாரம்பரிய பாடல்",
+    "year": null,
+    "language": "Tamil",
+    "verses": [
+      {
+        "label": "சரணம் 1",
+        "text": "நன்றி சொல்வேன் நன்றி சொல்வேன்\nஎன் தேவனுக்கு நன்றி சொல்வேன்\nஅவர் கிருபை பெரியது\nஅவர் அன்பு நிலையானது",
+        "text_en": "Nandri solvean nandri solvean\nEn devanukku nandri solvean\nAvar kirubai periyathu\nAvar anbu nilaiyaanathu"
+      },
+      {
+        "label": "சரணம் 2",
+        "text": "என் ஜீவனுக்காக நன்றி\nஎன் குடும்பத்திற்காக நன்றி\nஎல்லா ஆசீர்வாதங்களுக்காக\nஉமக்கு நன்றி சொல்வேன்",
+        "text_en": "En jeevanukkaaga nandri\nEn kudumbathirkaaga nandri\nEllaa aaseervaathangalukkaaga\nUmakku nandri solvean"
+      }
+    ]
+  }
+]

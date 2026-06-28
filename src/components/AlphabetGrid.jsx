@@ -2,14 +2,22 @@ import React from 'react';
 import { View, TouchableOpacity, Text, StyleSheet } from 'react-native';
 import { useSettings } from '../context/SettingsContext';
 
-const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+const ALPHABETS = {
+  English: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split(''),
+  Telugu: 'అ ఆ ఇ ఈ ఉ ఊ ఋ ఎ ఏ ఐ ఒ ఓ ఔ క ఖ గ ఘ చ ఛ జ ఝ ట ఠ డ ఢ ణ త థ ద ధ న ప ఫ బ భ మ య ర ల ವ ಶ ಷ ಸ ಹ ಳ ಕ್ಷ ఱ'.split(' '),
+  Hindi: 'अ आ इ ई उ ऊ ऋ ए ऐ ओ औ क ख ग घ च छ ज झ ञ ट ठ ड ढ ण त थ द ध न प फ ब भ म य र ल व श ष स ह'.split(' '),
+  Tamil: 'அ ஆ இ ஈ உ ஊ எ ஏ ஐ ஒ ஓ ஔ க ங ச ஞ ட ண த ந ப ம ய ர ல வ ழ ள ற ன'.split(' '),
+  Kannada: 'ಅ ಆ ಇ ಈ ಉ ಊ ಋ ಎ ಏ ಐ ಒ ಓ ಔ ಕ ಖ ಗ ಘ ಙ ಚ ಛ ಜ ಝ ಞ ಟ ಠ ಡ ಢ ಣ ತ ಥ ದ ಧ ನ ಪ ಫ ಬ ಭ ಮ ಯ ರ ಲ ವ ಶ ಷ ಸ ಹ ಳ'.split(' '),
+  Marathi: 'अ आ इ ई उ ऊ ऋ ए ऐ ओ औ क ख ग घ च छ ज झ ञ ट ठ ड ढ ण त थ द ध न प फ ब भ म य र ल व श ष स ह ळ क्ष ज्ञ'.split(' ')
+};
 
-export default function AlphabetGrid({ activeLetter, onSelectLetter, availableLetters }) {
+export default function AlphabetGrid({ activeLetter, onSelectLetter, availableLetters, language = 'English' }) {
   const { colors } = useSettings();
+  const letters = ALPHABETS[language] || ALPHABETS['English'];
 
   return (
     <View style={styles.grid}>
-      {LETTERS.map((letter) => {
+      {letters.map((letter) => {
         const isActive = activeLetter === letter;
         const hasHymns = availableLetters.has(letter);
 

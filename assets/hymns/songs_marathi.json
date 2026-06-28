@@ -1,0 +1,148 @@
+[
+  {
+    "id": "mr-yeshu-mazha",
+    "number": 1,
+    "title": "येशू माझा मेंढपाळ",
+    "title_en": "Yeshu Mazha Mendhpal",
+    "author": "स्तोत्र 23 (अनुवाद)",
+    "year": null,
+    "language": "Marathi",
+    "verses": [
+      {
+        "label": "कडवे 1",
+        "text": "परमेश्वर माझा मेंढपाळ आहे\nमला कशाची वाण पडणार नाही\nतो मला हिरव्यागार कुरणात बसवतो\nतो मला शांत पाण्याजवळ नेतो",
+        "text_en": "Parmeshwar mazha mendhpal aahe\nMala kashachi vaan padnaar nahi\nTo mala hirvyagaar kuranaat basavto\nTo mala shaant paanyajawal neto"
+      },
+      {
+        "label": "कडवे 2",
+        "text": "तो माझ्या जिवाला विश्रांती देतो\nनीतीच्या मार्गांने मला चालवतो\nमृत्यूच्या छायेच्या दरीतून जरी गेलो\nतरी कोणत्याही अरिष्टाला भिणार नाही",
+        "text_en": "To mazhya jivala vishranti deto\nNeetichya margane mala chalavto\nMrutyuchya chhayechya dareetun jari gelo\nTari kontyahi arishtala bhinaar nahi"
+      },
+      {
+        "label": "कडवे 3",
+        "text": "कारण तू माझ्याबरोबर आहेस\nतुझी काठी आणि तुझा दंडुका\nमला सांत्वन देतात\nखचित चांगुलपण आणि दया माझ्यासोबत राहील",
+        "text_en": "Karan tu mazhyabarobar aahes\nTujhi kathi aani tujha danduka\nMala saantvan detaat\nKhachit chaangulpan aani daya mazhyasobat raahil"
+      }
+    ]
+  },
+  {
+    "id": "mr-stuti-kara",
+    "number": 2,
+    "title": "स्तुती करा परमेश्वराची",
+    "title_en": "Stuti Kara Parmeshwarachi",
+    "author": "पारंपारिक स्तोत्र",
+    "year": null,
+    "language": "Marathi",
+    "verses": [
+      {
+        "label": "कडवे 1",
+        "text": "स्तुती करा परमेश्वराची\nकारण तो चांगला आहे\nत्याची कृपा सदासर्वकाळ\nटिकून राहील",
+        "text_en": "Stuti kara parmeshwarachi\nKaran to chaangla aahe\nTyachi krupa sadasarvakaal\nTikun raahil"
+      },
+      {
+        "label": "कडवे 2",
+        "text": "देवांच्या देवाची स्तुती करा\nप्रभूंच्या प्रभूची स्तुती करा\nतो एकटाच मोठी अद्भुते करतो\nत्याची कृपा सनातन आहे",
+        "text_en": "Devanchya devachi stuti kara\nPrabhunchya prabhuchi stuti kara\nTo ekatach mothi adbhute karto\nTyachi krupa sanatan aahe"
+      },
+      {
+        "label": "कडवे 3",
+        "text": "ज्याने आकाशाची बुद्धीने रचना केली\nज्याने पृथ्वी पाण्यावर पसरली\nज्याने सूर्य चंद्र तारे निर्माण केले\nत्याची कृपा सनातन आहे",
+        "text_en": "Jyane aakashachi buddhine rachana keli\nJyane prithvi paanyavar pasarli\nJyane surya chandra tare nirman kele\nTyachi krupa sanatan aahe"
+      }
+    ]
+  },
+  {
+    "id": "mr-adbhut-krupa",
+    "number": 3,
+    "title": "अद्भुत कृपा",
+    "title_en": "Adbhut Krupa",
+    "author": "जॉन न्यूटन (अनुवाद)",
+    "year": 1779,
+    "language": "Marathi",
+    "verses": [
+      {
+        "label": "कडवे 1",
+        "text": "अद्भुत कृपा किती गोड आवाज\nज्याने माझ्यासारख्या पाप्याला वाचवले\nमी हरवलो होतो पण आता सापडलो\nआंधळा होतो पण आता पाहतो",
+        "text_en": "Adbhut krupa kiti god aawaz\nJyane mazhyasarkhya paapyala vachavle\nMi haravlo hoto pan aata saapadlo\nAandhala hoto pan aata pahato"
+      },
+      {
+        "label": "कडवे 2",
+        "text": "कृपेनेच माझ्या हृदयाला\nभय बाळगायला शिकवले\nकृपेनेच माझी भीती\nदूर केली मी विश्वास ठेवला तेव्हा",
+        "text_en": "Krupenech mazhya hrudayala\nBhay balagayala shikavle\nKrupenech mazhi bhiti\nDoor keli mi vishwas thevla tevha"
+      },
+      {
+        "label": "कडवे 3",
+        "text": "अनेक धोके कष्ट आणि सापळ्यांतून\nमी आधीच आलो आहे\nकृपेने मला इथपर्यंत सुरक्षित आणले\nकृपा मला घरी नेईल",
+        "text_en": "Anek dhoke kashta aani saplyantun\nMi aadhich aalo aahe\nKrupene mala ithparyant surakshit aanle\nKrupa mala ghari neil"
+      }
+    ]
+  },
+  {
+    "id": "mr-pavitra-pavitra",
+    "number": 4,
+    "title": "पवित्र पवित्र पवित्र",
+    "title_en": "Pavitra Pavitra Pavitra",
+    "author": "रेजिनल्ड हेबर (अनुवाद)",
+    "year": 1826,
+    "language": "Marathi",
+    "verses": [
+      {
+        "label": "कडवे 1",
+        "text": "पवित्र पवित्र पवित्र\nसर्वशक्तिमान प्रभू देवा\nसकाळी आमचे गीत तुझ्यासाठी उठेल\nपवित्र पवित्र पवित्र दयाळू आणि शक्तिमान",
+        "text_en": "Pavitra pavitra pavitra\nSarvashaktimaan prabhu deva\nSakali aamche geet tujhyasathi uthel\nPavitra pavitra pavitra dayalu aani shaktimaan"
+      },
+      {
+        "label": "कडवे 2",
+        "text": "पवित्र पवित्र पवित्र\nसर्व संत तुझी आराधना करतात\nआपले सोन्याचे मुकुट उतरवून\nकाचेच्या समुद्राभोवती",
+        "text_en": "Pavitra pavitra pavitra\nSarv sant tujhi aaraadhana kartaat\nApale sonyache mukut utarvun\nKaachechya samudrabhavti"
+      }
+    ]
+  },
+  {
+    "id": "mr-kalvari-krusavar",
+    "number": 5,
+    "title": "कलवारी क्रुसावर",
+    "title_en": "Kalvari Krusavar",
+    "author": "पारंपारिक स्तोत्र",
+    "year": null,
+    "language": "Marathi",
+    "verses": [
+      {
+        "label": "कडवे 1",
+        "text": "कलवारी क्रुसावर माझा येशू\nत्याने आपला प्राण दिला\nमाझ्या पापांसाठी\nत्याने आपले रक्त सांडले",
+        "text_en": "Kalvari krusavar mazha Yeshu\nTyane aapla praan dila\nMazhya paapansathi\nTyane aaple rakta saandle"
+      },
+      {
+        "label": "कडवे 2",
+        "text": "काट्यांचा मुकुट त्याने धरला\nवेदना त्याने सहन केल्या\nमला वाचवण्यासाठी\nक्रुसावरचा मृत्यू स्वीकारला",
+        "text_en": "Kaatyancha mukut tyane dharla\nVedana tyane sahan kelya\nMala vachavnyasathi\nKrusavarcha mrutyu sweekaarla"
+      },
+      {
+        "label": "कडवे 3",
+        "text": "तिसऱ्या दिवशी उठला\nमृत्यूवर विजय मिळवला\nसार्वकालिक जीवन मला\nमोफत दिले",
+        "text_en": "Tisrya divshi uthla\nMrutyuvar vijay milavla\nSaarvakaalik jeevan mala\nMophat dile"
+      }
+    ]
+  },
+  {
+    "id": "mr-aaradhana",
+    "number": 6,
+    "title": "आराधना आराधना",
+    "title_en": "Aaradhana Aaradhana",
+    "author": "पारंपारिक स्तोत्र",
+    "year": null,
+    "language": "Marathi",
+    "verses": [
+      {
+        "label": "कडवे 1",
+        "text": "आराधना आराधना\nयेशूला आराधना\nराजांच्या राजाला आराधना\nप्रभूंच्या प्रभूला आराधना",
+        "text_en": "Aaradhana aaradhana\nYeshula aaradhana\nRajanchya rajala aaradhana\nPrabhunchya prabhula aaradhana"
+      },
+      {
+        "label": "कडवे 2",
+        "text": "महिमा आणि सन्मान तुलाच\nस्तुती आणि स्तोत्र तुलाच\nसर्व सृष्टी तुझे गुणगान करील\nयुगानुयुगे तूच देव आहेस",
+        "text_en": "Mahima aani sanmaan tulach\nStuti aani stotra tulach\nSarv srushti tujhe gungaan karil\nYuganuyuge tuch dev aahes"
+      }
+    ]
+  }
+]

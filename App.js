@@ -12,6 +12,7 @@ import { RecentProvider } from './src/context/RecentContext';
 
 import HomeScreen from './src/screens/HomeScreen';
 import HymnDetailScreen from './src/screens/HymnDetailScreen';
+import SermonDetailScreen from './src/screens/SermonDetailScreen';
 import FavoritesScreen from './src/screens/FavoritesScreen';
 import SettingsScreen from './src/screens/SettingsScreen';
 
@@ -34,6 +35,11 @@ function HomeStack() {
         name="HymnDetail"
         component={HymnDetailScreen}
         options={({ route }) => ({ title: '' })}
+      />
+      <Stack.Screen
+        name="SermonDetail"
+        component={SermonDetailScreen}
+        options={{ title: '' }}
       />
     </Stack.Navigator>
   );
