@@ -220,6 +220,83 @@ export default function HomeScreen({ navigation }) {
           </View>
         )}
 
+        {/* Index Mode Tabs (Only for non-English) */}
+        {selectedLanguage !== 'English' && mode !== 'number' && (
+          <View style={[styles.indexTabsContainer, { borderBottomColor: colors.border }]}>
+            <TouchableOpacity 
+              style={[styles.indexTab, indexMode === 'native' && { borderBottomColor: colors.accent }]}
+              onPress={() => {
+                setIndexMode('native');
+                setActiveLetter(ALPHABETS[selectedLanguage] ? ALPHABETS[selectedLanguage][0] : 'A');
+              }}
+            >
+              <Text style={[styles.indexTabText, { color: indexMode === 'native' ? colors.accent : colors.secondary }]}>
+                {selectedLanguage} Index
+              </Text>
+            </TouchableOpacity>
+            <TouchableOpacity 
+              style={[styles.indexTab, indexMode === 'english' && { borderBottomColor: colors.accent }]}
+              onPress={() => {
+                setIndexMode('english');
+                setActiveLetter('A');
+              }}
+            >
+              <Text style={[styles.indexTabText, { color: indexMode === 'english' ? colors.accent : colors.secondary }]}>
+                English Index
+              </Text>
+            </TouchableOpacity>
+          </View>
+        )}
+
+        {/* Alphabet Grid (browse mode only) */}
+        {mode === 'browse' && (
+          <AlphabetGrid
+            language={indexMode === 'english' ? 'English' : selectedLanguage}
+            activeLetter={activeLetter}
+            onSelectLetter={handleSelectLetter}
+            availableLetters={availableLetters}
+          />
+        )}
+
+        {/* Mode Toggle Buttons */}
+        <View style={styles.modeToggle}>
+          <TouchableOpacity
+            style={[
+              styles.modeBtn,
+              { borderColor: colors.border },
+              mode === 'browse' && { backgroundColor: colors.accent, borderColor: colors.accent }
+            ]}
+            onPress={() => setMode('browse')}
+          >
+            <Ionicons name="text-outline" size={16} color={mode === 'browse' ? '#FFF' : colors.secondary} />
+            <Text style={[styles.modeBtnText, { color: mode === 'browse' ? '#FFF' : colors.secondary }]}>A-Z</Text>
+          </TouchableOpacity>
+          
+          <TouchableOpacity
+            style={[
+              styles.modeBtn,
+              { borderColor: colors.border },
+              mode === 'number' && { backgroundColor: colors.accent, borderColor: colors.accent }
+            ]}
+            onPress={handleToggleNumberMode}
+          >
+            <Ionicons name="list-outline" size={16} color={mode === 'number' ? '#FFF' : colors.secondary} />
+            <Text style={[styles.modeBtnText, { color: mode === 'number' ? '#FFF' : colors.secondary }]}>123</Text>
+          </TouchableOpacity>
+          
+          <TouchableOpacity
+            style={[
+              styles.modeBtn,
+              { borderColor: colors.border },
+              mode === 'topic' && { backgroundColor: colors.accent, borderColor: colors.accent }
+            ]}
+            onPress={handleToggleTopicMode}
+          >
+            <Ionicons name="pricetag-outline" size={16} color={mode === 'topic' ? '#FFF' : colors.secondary} />
+            <Text style={[styles.modeBtnText, { color: mode === 'topic' ? '#FFF' : colors.secondary }]}>Topics</Text>
+          </TouchableOpacity>
+        </View>
+
         {/* Section Header */}
         {mode !== 'topic' && (
         <View style={[styles.sectionHeader, { borderBottomColor: colors.border }]}>
@@ -326,85 +403,6 @@ export default function HomeScreen({ navigation }) {
           <SearchBar value={query} onChangeText={handleSearch} />
         )}
 
-        {/* Index Mode Tabs (Only for non-English) */}
-        {category === 'Songs' && selectedLanguage !== 'English' && !showSearch && mode !== 'number' && (
-          <View style={[styles.indexTabsContainer, { borderBottomColor: colors.border }]}>
-            <TouchableOpacity 
-              style={[styles.indexTab, indexMode === 'native' && { borderBottomColor: colors.accent }]}
-              onPress={() => {
-                setIndexMode('native');
-                setActiveLetter(ALPHABETS[selectedLanguage] ? ALPHABETS[selectedLanguage][0] : 'A');
-              }}
-            >
-              <Text style={[styles.indexTabText, { color: indexMode === 'native' ? colors.accent : colors.secondary }]}>
-                {selectedLanguage} Index
-              </Text>
-            </TouchableOpacity>
-            <TouchableOpacity 
-              style={[styles.indexTab, indexMode === 'english' && { borderBottomColor: colors.accent }]}
-              onPress={() => {
-                setIndexMode('english');
-                setActiveLetter('A');
-              }}
-            >
-              <Text style={[styles.indexTabText, { color: indexMode === 'english' ? colors.accent : colors.secondary }]}>
-                English Index
-              </Text>
-            </TouchableOpacity>
-          </View>
-        )}
-
-        {/* Alphabet Grid & Number Mode Toggle (Songs Only) */}
-        {category === 'Songs' && !showSearch && (
-          <>
-            {mode === 'browse' && (
-              <AlphabetGrid
-                language={indexMode === 'english' ? 'English' : selectedLanguage}
-                activeLetter={activeLetter}
-                onSelectLetter={handleSelectLetter}
-                availableLetters={availableLetters}
-              />
-            )}
-            <View style={styles.modeToggle}>
-              <TouchableOpacity
-                style={[
-                  styles.modeBtn,
-                  { borderColor: colors.border },
-                  mode === 'browse' && { backgroundColor: colors.accent, borderColor: colors.accent }
-                ]}
-                onPress={() => setMode('browse')}
-              >
-                <Ionicons name="text-outline" size={16} color={mode === 'browse' ? '#FFF' : colors.secondary} />
-                <Text style={[styles.modeBtnText, { color: mode === 'browse' ? '#FFF' : colors.secondary }]}>A-Z</Text>
-              </TouchableOpacity>
-              
-              <TouchableOpacity
-                style={[
-                  styles.modeBtn,
-                  { borderColor: colors.border },
-                  mode === 'number' && { backgroundColor: colors.accent, borderColor: colors.accent }
-                ]}
-                onPress={handleToggleNumberMode}
-              >
-                <Ionicons name="list-outline" size={16} color={mode === 'number' ? '#FFF' : colors.secondary} />
-                <Text style={[styles.modeBtnText, { color: mode === 'number' ? '#FFF' : colors.secondary }]}>123</Text>
-              </TouchableOpacity>
-              
-              <TouchableOpacity
-                style={[
-                  styles.modeBtn,
-                  { borderColor: colors.border },
-                  mode === 'topic' && { backgroundColor: colors.accent, borderColor: colors.accent }
-                ]}
-                onPress={handleToggleTopicMode}
-              >
-                <Ionicons name="pricetag-outline" size={16} color={mode === 'topic' ? '#FFF' : colors.secondary} />
-                <Text style={[styles.modeBtnText, { color: mode === 'topic' ? '#FFF' : colors.secondary }]}>Topics</Text>
-              </TouchableOpacity>
-            </View>
-          </>
-        )}
-
         {/* Main List */}
         <FlatList
           data={displayedItems}
@@ -434,7 +432,7 @@ export default function HomeScreen({ navigation }) {
               />
             );
           }}
-        ListHeaderComponent={renderListHeader}
+        ListHeaderComponent={category === 'Songs' && !showSearch ? renderListHeader : renderListHeader}
         ListEmptyComponent={
           <View style={styles.empty}>
             <Ionicons
